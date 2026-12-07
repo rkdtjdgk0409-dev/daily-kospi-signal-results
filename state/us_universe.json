@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_at": "2026-11-04T21:04:04-05:00",
+  "snapshot_at": "2026-12-07T15:17:10-05:00",
   "sources": {
     "S&P 500": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
     "NASDAQ-100": "https://api.nasdaq.com/api/quote/list-type/nasdaq100"
@@ -89,12 +89,6 @@
         "ticker": "AEP",
         "yf_ticker": "AEP",
         "name": "American Electric Power",
-        "sector": "Utilities"
-      },
-      {
-        "ticker": "AES",
-        "yf_ticker": "AES",
-        "name": "AES Corporation",
         "sector": "Utilities"
       },
       {
@@ -2348,6 +2342,12 @@
         "sector": "Financials"
       },
       {
+        "ticker": "RKT",
+        "yf_ticker": "RKT",
+        "name": "Rocket Companies",
+        "sector": "Financials"
+      },
+      {
         "ticker": "RL",
         "yf_ticker": "RL",
         "name": "Ralph Lauren Corporation",
@@ -2448,6 +2448,12 @@
         "yf_ticker": "SMCI",
         "name": "Supermicro",
         "sector": "Information Technology"
+      },
+      {
+        "ticker": "SN",
+        "yf_ticker": "SN",
+        "name": "SharkNinja",
+        "sector": "Consumer Discretionary"
       },
       {
         "ticker": "SNA",
@@ -2580,12 +2586,6 @@
         "yf_ticker": "TDY",
         "name": "Teledyne Technologies",
         "sector": "Information Technology"
-      },
-      {
-        "ticker": "TECH",
-        "yf_ticker": "TECH",
-        "name": "Bio-Techne",
-        "sector": "Health Care"
       },
       {
         "ticker": "TEL",
@@ -3812,6 +3812,38 @@
           "yf_ticker": "KVUE",
           "name": "Kenvue",
           "sector": "Consumer Staples"
+        }
+      ]
+    },
+    {
+      "detected_at": "2026-12-07T15:17:10-05:00",
+      "index": "S&P 500",
+      "added": [
+        {
+          "ticker": "RKT",
+          "yf_ticker": "RKT",
+          "name": "Rocket Companies",
+          "sector": "Financials"
+        },
+        {
+          "ticker": "SN",
+          "yf_ticker": "SN",
+          "name": "SharkNinja",
+          "sector": "Consumer Discretionary"
+        }
+      ],
+      "removed": [
+        {
+          "ticker": "AES",
+          "yf_ticker": "AES",
+          "name": "AES Corporation",
+          "sector": "Utilities"
+        },
+        {
+          "ticker": "TECH",
+          "yf_ticker": "TECH",
+          "name": "Bio-Techne",
+          "sector": "Health Care"
         }
       ]
     }
