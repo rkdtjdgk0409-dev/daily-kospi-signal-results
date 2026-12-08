@@ -7,13 +7,13 @@
       "market": "KOSPI",
       "entry_date": "2026-08-24",
       "entry_price": 79300.0,
-      "highest_close": 109400.0,
+      "highest_close": 109800.0,
       "tp1_done": true,
-      "last_status": "TAKE PROFIT",
+      "last_status": "STRONG HOLD",
       "last_exit_risk": 4.0,
-      "last_close": 109400.0,
-      "trailing_stop": 99977.4,
-      "updated_date": "2026-12-08",
+      "last_close": 109800.0,
+      "trailing_stop": 100557.2,
+      "updated_date": "2026-12-07",
       "tp1_date": "2026-10-07"
     },
     "103140": {
@@ -53,10 +53,10 @@
       "highest_close": 79900.0,
       "tp1_done": true,
       "last_status": "HOLD",
-      "last_exit_risk": 35.0,
-      "last_close": 74900.0,
-      "trailing_stop": 66166.26,
-      "updated_date": "2026-12-08",
+      "last_exit_risk": 31.0,
+      "last_close": 76900.0,
+      "trailing_stop": 66344.87,
+      "updated_date": "2026-12-07",
       "tp1_date": "2026-10-30"
     },
     "112610": {
@@ -83,9 +83,9 @@
       "tp1_done": false,
       "last_status": "STRONG HOLD",
       "last_exit_risk": 4.0,
-      "last_close": 199000.0,
-      "trailing_stop": 145728.47,
-      "updated_date": "2026-12-08"
+      "last_close": 192700.0,
+      "trailing_stop": 145071.05,
+      "updated_date": "2026-12-07"
     },
     "293490": {
       "ticker": "293490",
@@ -95,11 +95,11 @@
       "entry_price": 10270.0,
       "highest_close": 13410.0,
       "tp1_done": false,
-      "last_status": "HOLD",
-      "last_exit_risk": 41.0,
-      "last_close": 12350.0,
+      "last_status": "WATCH",
+      "last_exit_risk": 47.0,
+      "last_close": 12270.0,
       "trailing_stop": 11379.04,
-      "updated_date": "2026-12-08"
+      "updated_date": "2026-12-07"
     },
     "078350": {
       "ticker": "078350",
@@ -124,10 +124,10 @@
       "highest_close": 17690.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 42.0,
-      "last_close": 15590.0,
+      "last_exit_risk": 35.0,
+      "last_close": 15710.0,
       "trailing_stop": 13765.51,
-      "updated_date": "2026-12-08"
+      "updated_date": "2026-12-07"
     },
     "068270": {
       "ticker": "068270",
@@ -138,10 +138,10 @@
       "highest_close": 222500.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 35.0,
-      "last_close": 219500.0,
-      "trailing_stop": 201011.15,
-      "updated_date": "2026-12-08"
+      "last_exit_risk": 33.0,
+      "last_close": 217500.0,
+      "trailing_stop": 200687.72,
+      "updated_date": "2026-12-07"
     },
     "009420": {
       "ticker": "009420",
@@ -153,9 +153,9 @@
       "tp1_done": true,
       "last_status": "STRONG HOLD",
       "last_exit_risk": 4.0,
-      "last_close": 64700.0,
-      "trailing_stop": 55424.67,
-      "updated_date": "2026-12-08",
+      "last_close": 64400.0,
+      "trailing_stop": 55595.12,
+      "updated_date": "2026-12-07",
       "tp1_date": "2026-12-01"
     },
     "121600": {
@@ -167,10 +167,10 @@
       "highest_close": 78500.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 33.0,
-      "last_close": 73500.0,
-      "trailing_stop": 61925.96,
-      "updated_date": "2026-12-08"
+      "last_exit_risk": 27.0,
+      "last_close": 70500.0,
+      "trailing_stop": 61100.4,
+      "updated_date": "2026-12-07"
     },
     "030530": {
       "ticker": "030530",
@@ -182,9 +182,9 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 33.0,
-      "last_close": 30450.0,
-      "trailing_stop": 25229.59,
-      "updated_date": "2026-12-08"
+      "last_close": 28550.0,
+      "trailing_stop": 25176.41,
+      "updated_date": "2026-12-07"
     },
     "290550": {
       "ticker": "290550",
@@ -194,11 +194,11 @@
       "entry_price": 27950.0,
       "highest_close": 36950.0,
       "tp1_done": false,
-      "last_status": "WATCH",
-      "last_exit_risk": 47.0,
-      "last_close": 29500.0,
+      "last_status": "HOLD",
+      "last_exit_risk": 31.0,
+      "last_close": 28900.0,
       "trailing_stop": 26930.35,
-      "updated_date": "2026-12-08"
+      "updated_date": "2026-12-07"
     },
     "035760": {
       "ticker": "035760",
@@ -209,10 +209,10 @@
       "highest_close": 55000.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 31.0,
-      "last_close": 48700.0,
-      "trailing_stop": 44106.43,
-      "updated_date": "2026-12-08"
+      "last_exit_risk": 25.0,
+      "last_close": 51000.0,
+      "trailing_stop": 44616.77,
+      "updated_date": "2026-12-07"
     },
     "090710": {
       "ticker": "090710",
@@ -222,11 +222,11 @@
       "entry_price": 7430.0,
       "highest_close": 7700.0,
       "tp1_done": false,
-      "last_status": "STRONG HOLD",
-      "last_exit_risk": 10.0,
-      "last_close": 7700.0,
-      "trailing_stop": 6146.4,
-      "updated_date": "2026-12-08"
+      "last_status": "HOLD",
+      "last_exit_risk": 25.0,
+      "last_close": 7300.0,
+      "trailing_stop": 6171.72,
+      "updated_date": "2026-12-07"
     },
     "302440": {
       "ticker": "302440",
@@ -237,10 +237,10 @@
       "highest_close": 40600.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 33.0,
-      "last_close": 39250.0,
-      "trailing_stop": 36095.64,
-      "updated_date": "2026-12-08"
+      "last_exit_risk": 35.0,
+      "last_close": 38900.0,
+      "trailing_stop": 35987.74,
+      "updated_date": "2026-12-07"
     },
     "192820": {
       "ticker": "192820",
@@ -251,10 +251,10 @@
       "highest_close": 336500.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 21.0,
-      "last_close": 319500.0,
-      "trailing_stop": 277210.98,
-      "updated_date": "2026-12-08"
+      "last_exit_risk": 7.0,
+      "last_close": 330500.0,
+      "trailing_stop": 278637.78,
+      "updated_date": "2026-12-07"
     },
     "326030": {
       "ticker": "326030",
@@ -265,10 +265,10 @@
       "highest_close": 97500.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 31.0,
-      "last_close": 90900.0,
-      "trailing_stop": 84663.66,
-      "updated_date": "2026-12-08"
+      "last_exit_risk": 29.0,
+      "last_close": 91400.0,
+      "trailing_stop": 84510.08,
+      "updated_date": "2026-12-07"
     }
   },
   "closed": [
@@ -1244,5 +1244,5 @@
       "exit_reason": "추세 반전 + DMI/Alpha 약화가 중첩"
     }
   ],
-  "updated_at": "2026-12-08T16:27:53+09:00"
+  "updated_at": "2026-12-09T04:07:34+09:00"
 }
