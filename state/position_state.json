@@ -39,10 +39,10 @@
       "highest_close": 15770.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 44.0,
-      "last_close": 14090.0,
-      "trailing_stop": 13667.81,
-      "updated_date": "2026-09-15"
+      "last_exit_risk": 7.0,
+      "last_close": 13660.0,
+      "trailing_stop": 13646.34,
+      "updated_date": "2026-12-10"
     },
     "251970": {
       "ticker": "251970",
@@ -1328,5 +1328,5 @@
       "exit_reason": "추세 반전 + DMI/Alpha 약화가 중첩"
     }
   ],
-  "updated_at": "2026-12-11T08:35:32+09:00"
+  "updated_at": "2026-12-11T09:12:09+09:00"
 }
