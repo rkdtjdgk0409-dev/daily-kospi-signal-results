@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T02:48:40+00:00",
+  "generated_at": "2026-12-15T03:38:33+00:00",
   "markets": {
     "KOSPI": [
       {
         "ticker": "005930",
         "name": "삼성전자",
         "market": "KOSPI",
-        "market_cap": 10096523.0,
+        "market_cap": 10002983.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "005930.KS"
       },
@@ -14,7 +14,7 @@
         "ticker": "000660",
         "name": "SK하이닉스",
         "market": "KOSPI",
-        "market_cap": 8092850.0,
+        "market_cap": 8000966.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "000660.KS"
       },
@@ -22,7 +22,7 @@
         "ticker": "005935",
         "name": "삼성전자우",
         "market": "KOSPI",
-        "market_cap": 1173869.0,
+        "market_cap": 1164241.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "005935.KS"
       },
@@ -30,7 +30,7 @@
         "ticker": "402340",
         "name": "SK스퀘어",
         "market": "KOSPI",
-        "market_cap": 874656.0,
+        "market_cap": 869379.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "402340.KS"
       },
@@ -38,7 +38,7 @@
         "ticker": "373220",
         "name": "LG에너지솔루션",
         "market": "KOSPI",
-        "market_cap": 807300.0,
+        "market_cap": 810810.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "373220.KS"
       },
@@ -46,7 +46,7 @@
         "ticker": "207940",
         "name": "삼성바이오로직스",
         "market": "KOSPI",
-        "market_cap": 685681.0,
+        "market_cap": 683253.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "207940.KS"
       },
@@ -54,7 +54,7 @@
         "ticker": "009150",
         "name": "삼성전기",
         "market": "KOSPI",
-        "market_cap": 667015.0,
+        "market_cap": 664027.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "009150.KS"
       },
@@ -62,7 +62,7 @@
         "ticker": "005380",
         "name": "현대차",
         "market": "KOSPI",
-        "market_cap": 544273.0,
+        "market_cap": 541221.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "005380.KS"
       },
@@ -70,7 +70,7 @@
         "ticker": "068270",
         "name": "셀트리온",
         "market": "KOSPI",
-        "market_cap": 499078.0,
+        "market_cap": 500238.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "068270.KS"
       },
@@ -78,7 +78,7 @@
         "ticker": "032830",
         "name": "삼성생명",
         "market": "KOSPI",
-        "market_cap": 480000.0,
+        "market_cap": 479000.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "032830.KS"
       },
@@ -86,7 +86,7 @@
         "ticker": "105560",
         "name": "KB금융",
         "market": "KOSPI",
-        "market_cap": 467478.0,
+        "market_cap": 469607.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "105560.KS"
       },
@@ -94,7 +94,7 @@
         "ticker": "028260",
         "name": "삼성물산",
         "market": "KOSPI",
-        "market_cap": 451637.0,
+        "market_cap": 450826.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "028260.KS"
       },
@@ -102,7 +102,7 @@
         "ticker": "034730",
         "name": "SK",
         "market": "KOSPI",
-        "market_cap": 397315.0,
+        "market_cap": 396590.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "034730.KS"
       },
@@ -110,7 +110,7 @@
         "ticker": "000270",
         "name": "기아",
         "market": "KOSPI",
-        "market_cap": 382605.0,
+        "market_cap": 381824.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "000270.KS"
       },
@@ -118,7 +118,7 @@
         "ticker": "006400",
         "name": "삼성SDI",
         "market": "KOSPI",
-        "market_cap": 375529.0,
+        "market_cap": 375931.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "006400.KS"
       },
@@ -126,7 +126,7 @@
         "ticker": "055550",
         "name": "신한지주",
         "market": "KOSPI",
-        "market_cap": 362923.0,
+        "market_cap": 364312.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "055550.KS"
       },
@@ -134,7 +134,7 @@
         "ticker": "012330",
         "name": "현대모비스",
         "market": "KOSPI",
-        "market_cap": 350749.0,
+        "market_cap": 348504.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "012330.KS"
       },
@@ -142,7 +142,7 @@
         "ticker": "012450",
         "name": "한화에어로스페이스",
         "market": "KOSPI",
-        "market_cap": 341350.0,
+        "market_cap": 340834.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "012450.KS"
       },
@@ -150,47 +150,47 @@
         "ticker": "034020",
         "name": "두산에너빌리티",
         "market": "KOSPI",
-        "market_cap": 298501.0,
+        "market_cap": 297861.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "034020.KS"
-      },
-      {
-        "ticker": "329180",
-        "name": "HD현대중공업",
-        "market": "KOSPI",
-        "market_cap": 273949.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "329180.KS"
       },
       {
         "ticker": "086790",
         "name": "하나금융지주",
         "market": "KOSPI",
-        "market_cap": 273390.0,
+        "market_cap": 275811.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "086790.KS"
       },
       {
-        "ticker": "066570",
-        "name": "LG전자",
+        "ticker": "329180",
+        "name": "HD현대중공업",
         "market": "KOSPI",
-        "market_cap": 244164.0,
+        "market_cap": 272899.0,
         "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "066570.KS"
+        "yf_ticker": "329180.KS"
       },
       {
         "ticker": "035420",
         "name": "NAVER",
         "market": "KOSPI",
-        "market_cap": 244062.0,
+        "market_cap": 242792.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "035420.KS"
+      },
+      {
+        "ticker": "066570",
+        "name": "LG전자",
+        "market": "KOSPI",
+        "market_cap": 242698.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "066570.KS"
       },
       {
         "ticker": "000810",
         "name": "삼성화재",
         "market": "KOSPI",
-        "market_cap": 222791.0,
+        "market_cap": 224130.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "000810.KS"
       },
@@ -198,7 +198,7 @@
         "ticker": "018260",
         "name": "삼성에스디에스",
         "market": "KOSPI",
-        "market_cap": 217819.0,
+        "market_cap": 217045.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "018260.KS"
       },
@@ -206,7 +206,7 @@
         "ticker": "005490",
         "name": "POSCO홀딩스",
         "market": "KOSPI",
-        "market_cap": 215141.0,
+        "market_cap": 214745.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "005490.KS"
       },
@@ -214,7 +214,7 @@
         "ticker": "010120",
         "name": "LS ELECTRIC",
         "market": "KOSPI",
-        "market_cap": 214200.0,
+        "market_cap": 214350.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "010120.KS"
       },
@@ -230,7 +230,7 @@
         "ticker": "316140",
         "name": "우리금융지주",
         "market": "KOSPI",
-        "market_cap": 205179.0,
+        "market_cap": 204074.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "316140.KS"
       },
@@ -238,7 +238,7 @@
         "ticker": "360750",
         "name": "TIGER 미국S&P500",
         "market": "KOSPI",
-        "market_cap": 199679.0,
+        "market_cap": 200755.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "360750.KS"
       },
@@ -246,41 +246,33 @@
         "ticker": "010130",
         "name": "고려아연",
         "market": "KOSPI",
-        "market_cap": 198502.0,
+        "market_cap": 199337.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "010130.KS"
-      },
-      {
-        "ticker": "069500",
-        "name": "KODEX 200",
-        "market": "KOSPI",
-        "market_cap": 196526.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "069500.KS"
       },
       {
         "ticker": "138040",
         "name": "메리츠금융지주",
         "market": "KOSPI",
-        "market_cap": 194290.0,
+        "market_cap": 195796.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "138040.KS"
+      },
+      {
+        "ticker": "069500",
+        "name": "KODEX 200",
+        "market": "KOSPI",
+        "market_cap": 195240.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "069500.KS"
       },
       {
         "ticker": "298040",
         "name": "효성중공업",
         "market": "KOSPI",
-        "market_cap": 189288.0,
+        "market_cap": 189009.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "298040.KS"
-      },
-      {
-        "ticker": "009540",
-        "name": "HD한국조선해양",
-        "market": "KOSPI",
-        "market_cap": 182241.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "009540.KS"
       },
       {
         "ticker": "267260",
@@ -291,10 +283,18 @@
         "yf_ticker": "267260.KS"
       },
       {
+        "ticker": "009540",
+        "name": "HD한국조선해양",
+        "market": "KOSPI",
+        "market_cap": 180825.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "009540.KS"
+      },
+      {
         "ticker": "051910",
         "name": "LG화학",
         "market": "KOSPI",
-        "market_cap": 178599.0,
+        "market_cap": 179305.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "051910.KS"
       },
@@ -302,7 +302,7 @@
         "ticker": "015760",
         "name": "한국전력",
         "market": "KOSPI",
-        "market_cap": 176540.0,
+        "market_cap": 177182.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "015760.KS"
       },
@@ -310,7 +310,7 @@
         "ticker": "033780",
         "name": "KT&G",
         "market": "KOSPI",
-        "market_cap": 169626.0,
+        "market_cap": 169730.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "033780.KS"
       },
@@ -334,23 +334,15 @@
         "ticker": "017670",
         "name": "SK텔레콤",
         "market": "KOSPI",
-        "market_cap": 154219.0,
+        "market_cap": 153790.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "017670.KS"
-      },
-      {
-        "ticker": "096770",
-        "name": "SK이노베이션",
-        "market": "KOSPI",
-        "market_cap": 153500.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "096770.KS"
       },
       {
         "ticker": "042660",
         "name": "한화오션",
         "market": "KOSPI",
-        "market_cap": 153207.0,
+        "market_cap": 152747.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "042660.KS"
       },
@@ -363,34 +355,42 @@
         "yf_ticker": "003550.KS"
       },
       {
+        "ticker": "096770",
+        "name": "SK이노베이션",
+        "market": "KOSPI",
+        "market_cap": 152655.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "096770.KS"
+      },
+      {
         "ticker": "042700",
         "name": "한미반도체",
         "market": "KOSPI",
-        "market_cap": 152404.0,
+        "market_cap": 151832.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "042700.KS"
-      },
-      {
-        "ticker": "035720",
-        "name": "카카오",
-        "market": "KOSPI",
-        "market_cap": 137330.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "035720.KS"
       },
       {
         "ticker": "024110",
         "name": "기업은행",
         "market": "KOSPI",
-        "market_cap": 136998.0,
+        "market_cap": 137875.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "024110.KS"
+      },
+      {
+        "ticker": "035720",
+        "name": "카카오",
+        "market": "KOSPI",
+        "market_cap": 136444.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "035720.KS"
       },
       {
         "ticker": "010140",
         "name": "삼성중공업",
         "market": "KOSPI",
-        "market_cap": 134376.0,
+        "market_cap": 134200.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "010140.KS"
       },
@@ -398,17 +398,9 @@
         "ticker": "028050",
         "name": "삼성E&A",
         "market": "KOSPI",
-        "market_cap": 126224.0,
+        "market_cap": 127008.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "028050.KS"
-      },
-      {
-        "ticker": "006800",
-        "name": "미래에셋증권",
-        "market": "KOSPI",
-        "market_cap": 125438.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "006800.KS"
       },
       {
         "ticker": "272210",
@@ -419,10 +411,18 @@
         "yf_ticker": "272210.KS"
       },
       {
+        "ticker": "006800",
+        "name": "미래에셋증권",
+        "market": "KOSPI",
+        "market_cap": 123537.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "006800.KS"
+      },
+      {
         "ticker": "488770",
         "name": "KODEX 머니마켓액티브",
         "market": "KOSPI",
-        "market_cap": 120267.0,
+        "market_cap": 120270.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "488770.KS"
       },
@@ -430,7 +430,7 @@
         "ticker": "267250",
         "name": "HD현대",
         "market": "KOSPI",
-        "market_cap": 119438.0,
+        "market_cap": 119596.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "267250.KS"
       },
@@ -438,7 +438,7 @@
         "ticker": "307950",
         "name": "현대오토에버",
         "market": "KOSPI",
-        "market_cap": 116689.0,
+        "market_cap": 116141.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "307950.KS"
       },
@@ -446,7 +446,7 @@
         "ticker": "030200",
         "name": "KT",
         "market": "KOSPI",
-        "market_cap": 115552.0,
+        "market_cap": 115930.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "030200.KS"
       },
@@ -454,7 +454,7 @@
         "ticker": "180640",
         "name": "한진칼",
         "market": "KOSPI",
-        "market_cap": 113696.0,
+        "market_cap": 113229.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "180640.KS"
       },
@@ -462,7 +462,7 @@
         "ticker": "278470",
         "name": "에이피알",
         "market": "KOSPI",
-        "market_cap": 113063.0,
+        "market_cap": 112876.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "278470.KS"
       },
@@ -470,7 +470,7 @@
         "ticker": "003490",
         "name": "대한항공",
         "market": "KOSPI",
-        "market_cap": 113044.0,
+        "market_cap": 111387.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "003490.KS"
       },
@@ -478,7 +478,7 @@
         "ticker": "133690",
         "name": "TIGER 미국나스닥100",
         "market": "KOSPI",
-        "market_cap": 109219.0,
+        "market_cap": 109713.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "133690.KS"
       },
@@ -486,31 +486,31 @@
         "ticker": "010950",
         "name": "S-Oil",
         "market": "KOSPI",
-        "market_cap": 107854.0,
+        "market_cap": 107742.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "010950.KS"
-      },
-      {
-        "ticker": "323410",
-        "name": "카카오뱅크",
-        "market": "KOSPI",
-        "market_cap": 100672.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "323410.KS"
       },
       {
         "ticker": "379800",
         "name": "KODEX 미국S&P500",
         "market": "KOSPI",
-        "market_cap": 99853.0,
+        "market_cap": 100375.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "379800.KS"
+      },
+      {
+        "ticker": "323410",
+        "name": "카카오뱅크",
+        "market": "KOSPI",
+        "market_cap": 100195.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "323410.KS"
       },
       {
         "ticker": "005830",
         "name": "DB손해보험",
         "market": "KOSPI",
-        "market_cap": 95631.0,
+        "market_cap": 96482.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "005830.KS"
       },
@@ -518,7 +518,7 @@
         "ticker": "047810",
         "name": "한국항공우주",
         "market": "KOSPI",
-        "market_cap": 94746.0,
+        "market_cap": 94941.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "047810.KS"
       },
@@ -526,7 +526,7 @@
         "ticker": "259960",
         "name": "크래프톤",
         "market": "KOSPI",
-        "market_cap": 93694.0,
+        "market_cap": 94149.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "259960.KS"
       },
@@ -534,7 +534,7 @@
         "ticker": "047050",
         "name": "포스코인터내셔널",
         "market": "KOSPI",
-        "market_cap": 93591.0,
+        "market_cap": 92359.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "047050.KS"
       },
@@ -550,23 +550,15 @@
         "ticker": "379810",
         "name": "KODEX 미국나스닥100",
         "market": "KOSPI",
-        "market_cap": 90861.0,
+        "market_cap": 91257.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "379810.KS"
-      },
-      {
-        "ticker": "064400",
-        "name": "LG씨엔에스",
-        "market": "KOSPI",
-        "market_cap": 90007.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "064400.KS"
       },
       {
         "ticker": "003230",
         "name": "삼양식품",
         "market": "KOSPI",
-        "market_cap": 89718.0,
+        "market_cap": 89568.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "003230.KS"
       },
@@ -579,26 +571,34 @@
         "yf_ticker": "079550.KS"
       },
       {
-        "ticker": "000720",
-        "name": "현대건설",
+        "ticker": "064400",
+        "name": "LG씨엔에스",
         "market": "KOSPI",
-        "market_cap": 84964.0,
+        "market_cap": 89329.0,
         "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "000720.KS"
+        "yf_ticker": "064400.KS"
       },
       {
         "ticker": "005940",
         "name": "NH투자증권",
         "market": "KOSPI",
-        "market_cap": 84733.0,
+        "market_cap": 85287.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "005940.KS"
+      },
+      {
+        "ticker": "000720",
+        "name": "현대건설",
+        "market": "KOSPI",
+        "market_cap": 85187.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "000720.KS"
       },
       {
         "ticker": "090430",
         "name": "아모레퍼시픽",
         "market": "KOSPI",
-        "market_cap": 81948.0,
+        "market_cap": 82358.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "090430.KS"
       },
@@ -606,39 +606,39 @@
         "ticker": "102110",
         "name": "TIGER 200",
         "market": "KOSPI",
-        "market_cap": 81688.0,
+        "market_cap": 81162.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "102110.KS"
-      },
-      {
-        "ticker": "161390",
-        "name": "한국타이어앤테크놀로지",
-        "market": "KOSPI",
-        "market_cap": 80767.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "161390.KS"
-      },
-      {
-        "ticker": "000150",
-        "name": "두산",
-        "market": "KOSPI",
-        "market_cap": 80726.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "000150.KS"
       },
       {
         "ticker": "352820",
         "name": "하이브",
         "market": "KOSPI",
-        "market_cap": 80049.0,
+        "market_cap": 80696.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "352820.KS"
+      },
+      {
+        "ticker": "000150",
+        "name": "두산",
+        "market": "KOSPI",
+        "market_cap": 80299.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "000150.KS"
+      },
+      {
+        "ticker": "161390",
+        "name": "한국타이어앤테크놀로지",
+        "market": "KOSPI",
+        "market_cap": 79652.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "161390.KS"
       },
       {
         "ticker": "071050",
         "name": "한국금융지주",
         "market": "KOSPI",
-        "market_cap": 77626.0,
+        "market_cap": 76790.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "071050.KS"
       },
@@ -646,7 +646,7 @@
         "ticker": "064350",
         "name": "현대로템",
         "market": "KOSPI",
-        "market_cap": 74762.0,
+        "market_cap": 74108.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "064350.KS"
       },
@@ -654,7 +654,7 @@
         "ticker": "011070",
         "name": "LG이노텍",
         "market": "KOSPI",
-        "market_cap": 73360.0,
+        "market_cap": 73005.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "011070.KS"
       },
@@ -662,7 +662,7 @@
         "ticker": "078930",
         "name": "GS",
         "market": "KOSPI",
-        "market_cap": 69950.0,
+        "market_cap": 69672.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "078930.KS"
       },
@@ -670,7 +670,7 @@
         "ticker": "021240",
         "name": "코웨이",
         "market": "KOSPI",
-        "market_cap": 69708.0,
+        "market_cap": 69357.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "021240.KS"
       },
@@ -678,7 +678,7 @@
         "ticker": "326030",
         "name": "SK바이오팜",
         "market": "KOSPI",
-        "market_cap": 67976.0,
+        "market_cap": 67898.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "326030.KS"
       },
@@ -686,7 +686,7 @@
         "ticker": "016360",
         "name": "삼성증권",
         "market": "KOSPI",
-        "market_cap": 67779.0,
+        "market_cap": 67689.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "016360.KS"
       },
@@ -694,7 +694,7 @@
         "ticker": "006260",
         "name": "LS",
         "market": "KOSPI",
-        "market_cap": 67704.0,
+        "market_cap": 67548.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "006260.KS"
       },
@@ -702,7 +702,7 @@
         "ticker": "000500",
         "name": "가온전선",
         "market": "KOSPI",
-        "market_cap": 67149.0,
+        "market_cap": 67000.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "000500.KS"
       },
@@ -710,7 +710,7 @@
         "ticker": "459580",
         "name": "KODEX CD금리액티브(합성)",
         "market": "KOSPI",
-        "market_cap": 62287.0,
+        "market_cap": 62288.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "459580.KS"
       },
@@ -718,7 +718,7 @@
         "ticker": "396500",
         "name": "TIGER 반도체TOP10",
         "market": "KOSPI",
-        "market_cap": 62045.0,
+        "market_cap": 61596.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "396500.KS"
       },
@@ -726,7 +726,7 @@
         "ticker": "032640",
         "name": "LG유플러스",
         "market": "KOSPI",
-        "market_cap": 61287.0,
+        "market_cap": 61457.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "032640.KS"
       },
@@ -734,7 +734,7 @@
         "ticker": "039490",
         "name": "키움증권",
         "market": "KOSPI",
-        "market_cap": 58358.0,
+        "market_cap": 58227.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "039490.KS"
       },
@@ -742,7 +742,7 @@
         "ticker": "128940",
         "name": "한미약품",
         "market": "KOSPI",
-        "market_cap": 56757.0,
+        "market_cap": 56311.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "128940.KS"
       },
@@ -758,7 +758,7 @@
         "ticker": "278530",
         "name": "KODEX 200TR",
         "market": "KOSPI",
-        "market_cap": 55714.0,
+        "market_cap": 55386.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "278530.KS"
       },
@@ -766,7 +766,7 @@
         "ticker": "007660",
         "name": "이수페타시스",
         "market": "KOSPI",
-        "market_cap": 54910.0,
+        "market_cap": 54690.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "007660.KS"
       },
@@ -774,31 +774,31 @@
         "ticker": "377300",
         "name": "카카오페이",
         "market": "KOSPI",
-        "market_cap": 52308.0,
+        "market_cap": 51563.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "377300.KS"
-      },
-      {
-        "ticker": "005387",
-        "name": "현대차2우B",
-        "market": "KOSPI",
-        "market_cap": 49638.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "005387.KS"
       },
       {
         "ticker": "009830",
         "name": "한화솔루션",
         "market": "KOSPI",
-        "market_cap": 49589.0,
+        "market_cap": 49645.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "009830.KS"
+      },
+      {
+        "ticker": "005387",
+        "name": "현대차2우B",
+        "market": "KOSPI",
+        "market_cap": 49467.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "005387.KS"
       },
       {
         "ticker": "498400",
         "name": "KODEX 200타겟위클리커버드콜",
         "market": "KOSPI",
-        "market_cap": 47599.0,
+        "market_cap": 47303.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "498400.KS"
       },
@@ -806,7 +806,7 @@
         "ticker": "000880",
         "name": "한화",
         "market": "KOSPI",
-        "market_cap": 46929.0,
+        "market_cap": 47196.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "000880.KS"
       },
@@ -822,31 +822,31 @@
         "ticker": "047040",
         "name": "대우건설",
         "market": "KOSPI",
-        "market_cap": 46060.0,
+        "market_cap": 45855.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "047040.KS"
-      },
-      {
-        "ticker": "271560",
-        "name": "오리온",
-        "market": "KOSPI",
-        "market_cap": 45340.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "271560.KS"
       },
       {
         "ticker": "088980",
         "name": "맥쿼리인프라",
         "market": "KOSPI",
-        "market_cap": 45306.0,
+        "market_cap": 45258.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "088980.KS"
+      },
+      {
+        "ticker": "271560",
+        "name": "오리온",
+        "market": "KOSPI",
+        "market_cap": 45181.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "271560.KS"
       },
       {
         "ticker": "458730",
         "name": "TIGER 미국배당다우존스",
         "market": "KOSPI",
-        "market_cap": 44922.0,
+        "market_cap": 45141.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "458730.KS"
       },
@@ -854,7 +854,7 @@
         "ticker": "241560",
         "name": "두산밥캣",
         "market": "KOSPI",
-        "market_cap": 44909.0,
+        "market_cap": 45052.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "241560.KS"
       },
@@ -862,7 +862,7 @@
         "ticker": "229200",
         "name": "KODEX 코스닥150",
         "market": "KOSPI",
-        "market_cap": 44608.0,
+        "market_cap": 44415.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "229200.KS"
       },
@@ -870,7 +870,7 @@
         "ticker": "381180",
         "name": "TIGER 미국필라델피아반도체나스닥",
         "market": "KOSPI",
-        "market_cap": 43355.0,
+        "market_cap": 43538.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "381180.KS"
       },
@@ -878,7 +878,7 @@
         "ticker": "036570",
         "name": "NC",
         "market": "KOSPI",
-        "market_cap": 41106.0,
+        "market_cap": 41063.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "036570.KS"
       },
@@ -886,17 +886,9 @@
         "ticker": "192820",
         "name": "코스맥스",
         "market": "KOSPI",
-        "market_cap": 40064.0,
+        "market_cap": 40234.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "192820.KS"
-      },
-      {
-        "ticker": "353200",
-        "name": "대덕전자",
-        "market": "KOSPI",
-        "market_cap": 39583.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "353200.KS"
       },
       {
         "ticker": "004020",
@@ -907,18 +899,10 @@
         "yf_ticker": "004020.KS"
       },
       {
-        "ticker": "267270",
-        "name": "HD건설기계",
-        "market": "KOSPI",
-        "market_cap": 39470.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "267270.KS"
-      },
-      {
         "ticker": "138930",
         "name": "BNK금융지주",
         "market": "KOSPI",
-        "market_cap": 39214.0,
+        "market_cap": 39275.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "138930.KS"
       },
@@ -926,31 +910,47 @@
         "ticker": "175330",
         "name": "JB금융지주",
         "market": "KOSPI",
-        "market_cap": 39076.0,
+        "market_cap": 39263.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "175330.KS"
       },
       {
-        "ticker": "001440",
-        "name": "대한전선",
+        "ticker": "353200",
+        "name": "대덕전자",
         "market": "KOSPI",
-        "market_cap": 39042.0,
+        "market_cap": 39237.0,
         "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "001440.KS"
+        "yf_ticker": "353200.KS"
+      },
+      {
+        "ticker": "267270",
+        "name": "HD건설기계",
+        "market": "KOSPI",
+        "market_cap": 39233.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "267270.KS"
       },
       {
         "ticker": "062040",
         "name": "산일전기",
         "market": "KOSPI",
-        "market_cap": 38978.0,
+        "market_cap": 39070.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "062040.KS"
+      },
+      {
+        "ticker": "001440",
+        "name": "대한전선",
+        "market": "KOSPI",
+        "market_cap": 39003.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "001440.KS"
       },
       {
         "ticker": "008930",
         "name": "한미사이언스",
         "market": "KOSPI",
-        "market_cap": 38116.0,
+        "market_cap": 38184.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "008930.KS"
       },
@@ -958,7 +958,7 @@
         "ticker": "051900",
         "name": "LG생활건강",
         "market": "KOSPI",
-        "market_cap": 37514.0,
+        "market_cap": 37589.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "051900.KS"
       },
@@ -966,17 +966,9 @@
         "ticker": "423160",
         "name": "KODEX KOFR금리액티브(합성)",
         "market": "KOSPI",
-        "market_cap": 37483.0,
+        "market_cap": 37485.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "423160.KS"
-      },
-      {
-        "ticker": "022100",
-        "name": "포스코DX",
-        "market": "KOSPI",
-        "market_cap": 37477.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "022100.KS"
       },
       {
         "ticker": "002380",
@@ -987,34 +979,42 @@
         "yf_ticker": "002380.KS"
       },
       {
+        "ticker": "022100",
+        "name": "포스코DX",
+        "market": "KOSPI",
+        "market_cap": 37249.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "022100.KS"
+      },
+      {
         "ticker": "357870",
         "name": "TIGER CD금리투자KIS(합성)",
         "market": "KOSPI",
-        "market_cap": 36964.0,
+        "market_cap": 36963.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "357870.KS"
-      },
-      {
-        "ticker": "454910",
-        "name": "두산로보틱스",
-        "market": "KOSPI",
-        "market_cap": 36753.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "454910.KS"
       },
       {
         "ticker": "360200",
         "name": "ACE 미국S&P500",
         "market": "KOSPI",
-        "market_cap": 36441.0,
+        "market_cap": 36628.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "360200.KS"
+      },
+      {
+        "ticker": "454910",
+        "name": "두산로보틱스",
+        "market": "KOSPI",
+        "market_cap": 36623.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "454910.KS"
       },
       {
         "ticker": "001040",
         "name": "CJ",
         "market": "KOSPI",
-        "market_cap": 36355.0,
+        "market_cap": 36296.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "001040.KS"
       },
@@ -1022,7 +1022,7 @@
         "ticker": "018880",
         "name": "한온시스템",
         "market": "KOSPI",
-        "market_cap": 35867.0,
+        "market_cap": 35816.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "018880.KS"
       },
@@ -1030,7 +1030,7 @@
         "ticker": "012750",
         "name": "에스원",
         "market": "KOSPI",
-        "market_cap": 35095.0,
+        "market_cap": 35163.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "012750.KS"
       },
@@ -1038,7 +1038,7 @@
         "ticker": "091160",
         "name": "KODEX 반도체",
         "market": "KOSPI",
-        "market_cap": 35026.0,
+        "market_cap": 34834.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "091160.KS"
       },
@@ -1046,7 +1046,7 @@
         "ticker": "010060",
         "name": "OCI홀딩스",
         "market": "KOSPI",
-        "market_cap": 34105.0,
+        "market_cap": 34235.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "010060.KS"
       },
@@ -1062,7 +1062,7 @@
         "ticker": "036460",
         "name": "한국가스공사",
         "market": "KOSPI",
-        "market_cap": 33371.0,
+        "market_cap": 33325.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "036460.KS"
       },
@@ -1070,49 +1070,49 @@
         "ticker": "011790",
         "name": "SKC",
         "market": "KOSPI",
-        "market_cap": 33181.0,
+        "market_cap": 33132.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "011790.KS"
-      },
-      {
-        "ticker": "161890",
-        "name": "한국콜마",
-        "market": "KOSPI",
-        "market_cap": 33047.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "161890.KS"
       },
       {
         "ticker": "411060",
         "name": "ACE KRX금현물",
         "market": "KOSPI",
-        "market_cap": 32900.0,
+        "market_cap": 33056.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "411060.KS"
+      },
+      {
+        "ticker": "161890",
+        "name": "한국콜마",
+        "market": "KOSPI",
+        "market_cap": 32953.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "161890.KS"
       },
       {
         "ticker": "000990",
         "name": "DB하이텍",
         "market": "KOSPI",
-        "market_cap": 32742.0,
+        "market_cap": 32656.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "000990.KS"
-      },
-      {
-        "ticker": "122630",
-        "name": "KODEX 레버리지",
-        "market": "KOSPI",
-        "market_cap": 32635.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "122630.KS"
       },
       {
         "ticker": "009420",
         "name": "한올바이오파마",
         "market": "KOSPI",
-        "market_cap": 32494.0,
+        "market_cap": 32337.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "009420.KS"
+      },
+      {
+        "ticker": "122630",
+        "name": "KODEX 레버리지",
+        "market": "KOSPI",
+        "market_cap": 32208.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "122630.KS"
       },
       {
         "ticker": "455890",
@@ -1123,42 +1123,26 @@
         "yf_ticker": "455890.KS"
       },
       {
-        "ticker": "148020",
-        "name": "RISE 200",
-        "market": "KOSPI",
-        "market_cap": 31913.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "148020.KS"
-      },
-      {
         "ticker": "273130",
         "name": "KODEX 종합채권(AA-이상)액티브",
         "market": "KOSPI",
-        "market_cap": 31769.0,
+        "market_cap": 31776.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "273130.KS"
       },
       {
-        "ticker": "005385",
-        "name": "현대차우",
+        "ticker": "148020",
+        "name": "RISE 200",
         "market": "KOSPI",
-        "market_cap": 31735.0,
+        "market_cap": 31713.0,
         "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "005385.KS"
-      },
-      {
-        "ticker": "233740",
-        "name": "KODEX 코스닥150레버리지",
-        "market": "KOSPI",
-        "market_cap": 31569.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "233740.KS"
+        "yf_ticker": "148020.KS"
       },
       {
         "ticker": "367380",
         "name": "ACE 미국나스닥100",
         "market": "KOSPI",
-        "market_cap": 31557.0,
+        "market_cap": 31695.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "367380.KS"
       },
@@ -1166,15 +1150,31 @@
         "ticker": "381170",
         "name": "TIGER 미국테크TOP10 INDXX",
         "market": "KOSPI",
-        "market_cap": 31543.0,
+        "market_cap": 31679.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "381170.KS"
+      },
+      {
+        "ticker": "005385",
+        "name": "현대차우",
+        "market": "KOSPI",
+        "market_cap": 31609.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "005385.KS"
+      },
+      {
+        "ticker": "233740",
+        "name": "KODEX 코스닥150레버리지",
+        "market": "KOSPI",
+        "market_cap": 31309.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "233740.KS"
       },
       {
         "ticker": "001450",
         "name": "현대해상",
         "market": "KOSPI",
-        "market_cap": 30476.0,
+        "market_cap": 30860.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "001450.KS"
       },
@@ -1182,7 +1182,7 @@
         "ticker": "088350",
         "name": "한화생명",
         "market": "KOSPI",
-        "market_cap": 29964.0,
+        "market_cap": 29921.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "088350.KS"
       },
@@ -1190,7 +1190,7 @@
         "ticker": "066970",
         "name": "엘앤에프",
         "market": "KOSPI",
-        "market_cap": 29661.0,
+        "market_cap": 29621.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "066970.KS"
       },
@@ -1198,7 +1198,7 @@
         "ticker": "302440",
         "name": "SK바이오사이언스",
         "market": "KOSPI",
-        "market_cap": 29186.0,
+        "market_cap": 29264.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "302440.KS"
       },
@@ -1206,31 +1206,31 @@
         "ticker": "111770",
         "name": "영원무역",
         "market": "KOSPI",
-        "market_cap": 28961.0,
+        "market_cap": 28831.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "111770.KS"
-      },
-      {
-        "ticker": "085620",
-        "name": "미래에셋생명",
-        "market": "KOSPI",
-        "market_cap": 28793.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "085620.KS"
       },
       {
         "ticker": "052690",
         "name": "한전기술",
         "market": "KOSPI",
-        "market_cap": 28703.0,
+        "market_cap": 28550.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "052690.KS"
+      },
+      {
+        "ticker": "085620",
+        "name": "미래에셋생명",
+        "market": "KOSPI",
+        "market_cap": 28455.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "085620.KS"
       },
       {
         "ticker": "103590",
         "name": "일진전기",
         "market": "KOSPI",
-        "market_cap": 28373.0,
+        "market_cap": 28277.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "103590.KS"
       },
@@ -1246,7 +1246,7 @@
         "ticker": "097950",
         "name": "CJ제일제당",
         "market": "KOSPI",
-        "market_cap": 27670.0,
+        "market_cap": 27504.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "097950.KS"
       },
@@ -1254,7 +1254,7 @@
         "ticker": "028670",
         "name": "팬오션",
         "market": "KOSPI",
-        "market_cap": 27103.0,
+        "market_cap": 27210.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "028670.KS"
       },
@@ -1270,7 +1270,7 @@
         "ticker": "017800",
         "name": "현대엘리베이터",
         "market": "KOSPI",
-        "market_cap": 26648.0,
+        "market_cap": 26209.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "017800.KS"
       },
@@ -1278,73 +1278,73 @@
         "ticker": "251270",
         "name": "넷마블",
         "market": "KOSPI",
-        "market_cap": 26192.0,
+        "market_cap": 26111.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "251270.KS"
-      },
-      {
-        "ticker": "310970",
-        "name": "TIGER MSCI Korea TR",
-        "market": "KOSPI",
-        "market_cap": 26083.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "310970.KS"
       },
       {
         "ticker": "457190",
         "name": "이수스페셜티케미컬",
         "market": "KOSPI",
-        "market_cap": 26018.0,
+        "market_cap": 26049.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "457190.KS"
+      },
+      {
+        "ticker": "310970",
+        "name": "TIGER MSCI Korea TR",
+        "market": "KOSPI",
+        "market_cap": 25895.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "310970.KS"
       },
       {
         "ticker": "395160",
         "name": "KODEX AI반도체TOP2플러스",
         "market": "KOSPI",
-        "market_cap": 25811.0,
+        "market_cap": 25632.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "395160.KS"
-      },
-      {
-        "ticker": "007340",
-        "name": "DN오토모티브",
-        "market": "KOSPI",
-        "market_cap": 25569.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "007340.KS"
-      },
-      {
-        "ticker": "004990",
-        "name": "롯데지주",
-        "market": "KOSPI",
-        "market_cap": 25464.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "004990.KS"
       },
       {
         "ticker": "026960",
         "name": "동서",
         "market": "KOSPI",
-        "market_cap": 25274.0,
+        "market_cap": 25324.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "026960.KS"
       },
       {
-        "ticker": "031210",
-        "name": "서울보증보험",
+        "ticker": "004990",
+        "name": "롯데지주",
         "market": "KOSPI",
-        "market_cap": 24909.0,
+        "market_cap": 25315.0,
         "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "031210.KS"
+        "yf_ticker": "004990.KS"
+      },
+      {
+        "ticker": "007340",
+        "name": "DN오토모티브",
+        "market": "KOSPI",
+        "market_cap": 25306.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "007340.KS"
       },
       {
         "ticker": "020150",
         "name": "롯데에너지머티리얼즈",
         "market": "KOSPI",
-        "market_cap": 24795.0,
+        "market_cap": 25109.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "020150.KS"
+      },
+      {
+        "ticker": "031210",
+        "name": "서울보증보험",
+        "market": "KOSPI",
+        "market_cap": 24769.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "031210.KS"
       },
       {
         "ticker": "006360",
@@ -1358,7 +1358,7 @@
         "ticker": "011780",
         "name": "금호석유화학",
         "market": "KOSPI",
-        "market_cap": 24621.0,
+        "market_cap": 24596.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "011780.KS"
       },
@@ -1366,7 +1366,7 @@
         "ticker": "082740",
         "name": "한화엔진",
         "market": "KOSPI",
-        "market_cap": 24283.0,
+        "market_cap": 24325.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "082740.KS"
       },
@@ -1374,7 +1374,7 @@
         "ticker": "486290",
         "name": "TIGER 미국나스닥100타겟데일리커버드콜",
         "market": "KOSPI",
-        "market_cap": 24147.0,
+        "market_cap": 24259.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "486290.KS"
       },
@@ -1382,7 +1382,7 @@
         "ticker": "004800",
         "name": "효성",
         "market": "KOSPI",
-        "market_cap": 23889.0,
+        "market_cap": 23905.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "004800.KS"
       },
@@ -1390,7 +1390,7 @@
         "ticker": "282330",
         "name": "BGF리테일",
         "market": "KOSPI",
-        "market_cap": 23701.0,
+        "market_cap": 23667.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "282330.KS"
       },
@@ -1398,71 +1398,71 @@
         "ticker": "383220",
         "name": "F&F",
         "market": "KOSPI",
-        "market_cap": 23559.0,
+        "market_cap": 23367.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "383220.KS"
-      },
-      {
-        "ticker": "487240",
-        "name": "KODEX AI전력핵심설비",
-        "market": "KOSPI",
-        "market_cap": 22894.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "487240.KS"
       },
       {
         "ticker": "004170",
         "name": "신세계",
         "market": "KOSPI",
-        "market_cap": 22716.0,
+        "market_cap": 22999.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "004170.KS"
+      },
+      {
+        "ticker": "487240",
+        "name": "KODEX AI전력핵심설비",
+        "market": "KOSPI",
+        "market_cap": 22859.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "487240.KS"
       },
       {
         "ticker": "449170",
         "name": "TIGER KOFR금리액티브(합성)",
         "market": "KOSPI",
-        "market_cap": 22633.0,
+        "market_cap": 22634.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "449170.KS"
-      },
-      {
-        "ticker": "005850",
-        "name": "에스엘",
-        "market": "KOSPI",
-        "market_cap": 22481.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "005850.KS"
-      },
-      {
-        "ticker": "395270",
-        "name": "HANARO Fn K-반도체",
-        "market": "KOSPI",
-        "market_cap": 22199.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "395270.KS"
-      },
-      {
-        "ticker": "472150",
-        "name": "TIGER 배당커버드콜액티브",
-        "market": "KOSPI",
-        "market_cap": 22194.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "472150.KS"
       },
       {
         "ticker": "139130",
         "name": "iM금융지주",
         "market": "KOSPI",
-        "market_cap": 22122.0,
+        "market_cap": 22263.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "139130.KS"
+      },
+      {
+        "ticker": "472150",
+        "name": "TIGER 배당커버드콜액티브",
+        "market": "KOSPI",
+        "market_cap": 22055.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "472150.KS"
+      },
+      {
+        "ticker": "395270",
+        "name": "HANARO Fn K-반도체",
+        "market": "KOSPI",
+        "market_cap": 22038.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "395270.KS"
+      },
+      {
+        "ticker": "005850",
+        "name": "에스엘",
+        "market": "KOSPI",
+        "market_cap": 21854.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "005850.KS"
       },
       {
         "ticker": "102780",
         "name": "KODEX 삼성그룹",
         "market": "KOSPI",
-        "market_cap": 21913.0,
+        "market_cap": 21842.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "102780.KS"
       },
@@ -1470,7 +1470,7 @@
         "ticker": "002790",
         "name": "아모레퍼시픽홀딩스",
         "market": "KOSPI",
-        "market_cap": 21867.0,
+        "market_cap": 21791.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "002790.KS"
       },
@@ -1478,31 +1478,31 @@
         "ticker": "011170",
         "name": "롯데케미칼",
         "market": "KOSPI",
-        "market_cap": 21602.0,
+        "market_cap": 21773.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "011170.KS"
-      },
-      {
-        "ticker": "450080",
-        "name": "에코프로머티",
-        "market": "KOSPI",
-        "market_cap": 21563.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "450080.KS"
       },
       {
         "ticker": "385540",
         "name": "RISE 종합채권(A-이상)액티브",
         "market": "KOSPI",
-        "market_cap": 21529.0,
+        "market_cap": 21538.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "385540.KS"
+      },
+      {
+        "ticker": "450080",
+        "name": "에코프로머티",
+        "market": "KOSPI",
+        "market_cap": 21527.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "450080.KS"
       },
       {
         "ticker": "489790",
         "name": "한화비전",
         "market": "KOSPI",
-        "market_cap": 21432.0,
+        "market_cap": 21306.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "489790.KS"
       },
@@ -1510,7 +1510,7 @@
         "ticker": "089860",
         "name": "롯데렌탈",
         "market": "KOSPI",
-        "market_cap": 21168.0,
+        "market_cap": 21150.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "089860.KS"
       },
@@ -1518,47 +1518,39 @@
         "ticker": "281820",
         "name": "케이씨텍",
         "market": "KOSPI",
-        "market_cap": 21125.0,
+        "market_cap": 21145.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "281820.KS"
-      },
-      {
-        "ticker": "000240",
-        "name": "한국앤컴퍼니",
-        "market": "KOSPI",
-        "market_cap": 21028.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "000240.KS"
       },
       {
         "ticker": "004370",
         "name": "농심",
         "market": "KOSPI",
-        "market_cap": 21016.0,
+        "market_cap": 20863.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "004370.KS"
-      },
-      {
-        "ticker": "001720",
-        "name": "신영증권",
-        "market": "KOSPI",
-        "market_cap": 20649.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "001720.KS"
       },
       {
         "ticker": "161510",
         "name": "PLUS 고배당주",
         "market": "KOSPI",
-        "market_cap": 20625.0,
+        "market_cap": 20585.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "161510.KS"
+      },
+      {
+        "ticker": "001720",
+        "name": "신영증권",
+        "market": "KOSPI",
+        "market_cap": 20566.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "001720.KS"
       },
       {
         "ticker": "003690",
         "name": "코리안리",
         "market": "KOSPI",
-        "market_cap": 20296.0,
+        "market_cap": 20358.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "003690.KS"
       },
@@ -1566,7 +1558,7 @@
         "ticker": "014680",
         "name": "한솔케미칼",
         "market": "KOSPI",
-        "market_cap": 20217.0,
+        "market_cap": 20260.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "014680.KS"
       },
@@ -1574,7 +1566,7 @@
         "ticker": "023530",
         "name": "롯데쇼핑",
         "market": "KOSPI",
-        "market_cap": 20170.0,
+        "market_cap": 20255.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "023530.KS"
       },
@@ -1582,7 +1574,7 @@
         "ticker": "009970",
         "name": "영원무역홀딩스",
         "market": "KOSPI",
-        "market_cap": 20125.0,
+        "market_cap": 20149.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "009970.KS"
       },
@@ -1595,10 +1587,18 @@
         "yf_ticker": "005440.KS"
       },
       {
+        "ticker": "181710",
+        "name": "NHN",
+        "market": "KOSPI",
+        "market_cap": 20044.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "181710.KS"
+      },
+      {
         "ticker": "279570",
         "name": "케이뱅크",
         "market": "KOSPI",
-        "market_cap": 20021.0,
+        "market_cap": 19818.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "279570.KS"
       }
@@ -1608,7 +1608,7 @@
         "ticker": "196170",
         "name": "알테오젠",
         "market": "KOSDAQ",
-        "market_cap": 120669.0,
+        "market_cap": 120529.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "196170.KQ"
       },
@@ -1616,7 +1616,7 @@
         "ticker": "277810",
         "name": "레인보우로보틱스",
         "market": "KOSDAQ",
-        "market_cap": 113877.0,
+        "market_cap": 113489.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "277810.KQ"
       },
@@ -1624,7 +1624,7 @@
         "ticker": "247540",
         "name": "에코프로비엠",
         "market": "KOSDAQ",
-        "market_cap": 101375.0,
+        "market_cap": 100944.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "247540.KQ"
       },
@@ -1632,7 +1632,7 @@
         "ticker": "086520",
         "name": "에코프로",
         "market": "KOSDAQ",
-        "market_cap": 95451.0,
+        "market_cap": 95315.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "086520.KQ"
       },
@@ -1640,7 +1640,7 @@
         "ticker": "036930",
         "name": "주성엔지니어링",
         "market": "KOSDAQ",
-        "market_cap": 66050.0,
+        "market_cap": 66096.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "036930.KQ"
       },
@@ -1648,7 +1648,7 @@
         "ticker": "000250",
         "name": "삼천당제약",
         "market": "KOSDAQ",
-        "market_cap": 45531.0,
+        "market_cap": 45062.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "000250.KQ"
       },
@@ -1656,7 +1656,7 @@
         "ticker": "108490",
         "name": "로보티즈",
         "market": "KOSDAQ",
-        "market_cap": 41739.0,
+        "market_cap": 41372.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "108490.KQ"
       },
@@ -1664,7 +1664,7 @@
         "ticker": "058470",
         "name": "리노공업",
         "market": "KOSDAQ",
-        "market_cap": 38944.0,
+        "market_cap": 38868.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "058470.KQ"
       },
@@ -1672,7 +1672,7 @@
         "ticker": "222800",
         "name": "심텍",
         "market": "KOSDAQ",
-        "market_cap": 37953.0,
+        "market_cap": 37755.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "222800.KQ"
       },
@@ -1680,7 +1680,7 @@
         "ticker": "028300",
         "name": "HLB",
         "market": "KOSDAQ",
-        "market_cap": 36452.0,
+        "market_cap": 36252.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "028300.KQ"
       },
@@ -1688,7 +1688,7 @@
         "ticker": "039030",
         "name": "이오테크닉스",
         "market": "KOSDAQ",
-        "market_cap": 34988.0,
+        "market_cap": 34926.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "039030.KQ"
       },
@@ -1696,7 +1696,7 @@
         "ticker": "310210",
         "name": "보로노이",
         "market": "KOSDAQ",
-        "market_cap": 34422.0,
+        "market_cap": 34068.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "310210.KQ"
       },
@@ -1704,7 +1704,7 @@
         "ticker": "403870",
         "name": "HPSP",
         "market": "KOSDAQ",
-        "market_cap": 33167.0,
+        "market_cap": 33332.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "403870.KQ"
       },
@@ -1712,7 +1712,7 @@
         "ticker": "240810",
         "name": "원익IPS",
         "market": "KOSDAQ",
-        "market_cap": 32984.0,
+        "market_cap": 32788.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "240810.KQ"
       },
@@ -1720,7 +1720,7 @@
         "ticker": "053800",
         "name": "안랩",
         "market": "KOSDAQ",
-        "market_cap": 29151.0,
+        "market_cap": 29318.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "053800.KQ"
       },
@@ -1728,7 +1728,7 @@
         "ticker": "298380",
         "name": "에이비엘바이오",
         "market": "KOSDAQ",
-        "market_cap": 28330.0,
+        "market_cap": 27826.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "298380.KQ"
       },
@@ -1736,7 +1736,7 @@
         "ticker": "437730",
         "name": "삼현",
         "market": "KOSDAQ",
-        "market_cap": 27082.0,
+        "market_cap": 26888.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "437730.KQ"
       },
@@ -1744,25 +1744,25 @@
         "ticker": "031980",
         "name": "피에스케이홀딩스",
         "market": "KOSDAQ",
-        "market_cap": 26004.0,
+        "market_cap": 25853.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "031980.KQ"
-      },
-      {
-        "ticker": "058610",
-        "name": "에스피지",
-        "market": "KOSDAQ",
-        "market_cap": 25593.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "058610.KQ"
       },
       {
         "ticker": "214450",
         "name": "파마리서치",
         "market": "KOSDAQ",
-        "market_cap": 25559.0,
+        "market_cap": 25403.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "214450.KQ"
+      },
+      {
+        "ticker": "058610",
+        "name": "에스피지",
+        "market": "KOSDAQ",
+        "market_cap": 25260.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "058610.KQ"
       },
       {
         "ticker": "141080",
@@ -1776,7 +1776,7 @@
         "ticker": "226950",
         "name": "올릭스",
         "market": "KOSDAQ",
-        "market_cap": 25071.0,
+        "market_cap": 24819.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "226950.KQ"
       },
@@ -1792,7 +1792,7 @@
         "ticker": "010170",
         "name": "대한광통신",
         "market": "KOSDAQ",
-        "market_cap": 23774.0,
+        "market_cap": 23696.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "010170.KQ"
       },
@@ -1800,31 +1800,31 @@
         "ticker": "030530",
         "name": "원익홀딩스",
         "market": "KOSDAQ",
-        "market_cap": 23326.0,
+        "market_cap": 23171.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "030530.KQ"
-      },
-      {
-        "ticker": "319660",
-        "name": "피에스케이",
-        "market": "KOSDAQ",
-        "market_cap": 22971.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "319660.KQ"
       },
       {
         "ticker": "095340",
         "name": "ISC",
         "market": "KOSDAQ",
-        "market_cap": 22956.0,
+        "market_cap": 22914.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "095340.KQ"
+      },
+      {
+        "ticker": "319660",
+        "name": "피에스케이",
+        "market": "KOSDAQ",
+        "market_cap": 22884.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "319660.KQ"
       },
       {
         "ticker": "263750",
         "name": "펄어비스",
         "market": "KOSDAQ",
-        "market_cap": 21524.0,
+        "market_cap": 21618.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "263750.KQ"
       },
@@ -1832,7 +1832,7 @@
         "ticker": "041510",
         "name": "에스엠",
         "market": "KOSDAQ",
-        "market_cap": 21361.0,
+        "market_cap": 21384.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "041510.KQ"
       },
@@ -1848,7 +1848,7 @@
         "ticker": "319400",
         "name": "현대무벡스",
         "market": "KOSDAQ",
-        "market_cap": 20983.0,
+        "market_cap": 20872.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "319400.KQ"
       },
@@ -1856,7 +1856,7 @@
         "ticker": "218410",
         "name": "RFHIC",
         "market": "KOSDAQ",
-        "market_cap": 20571.0,
+        "market_cap": 20465.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "218410.KQ"
       },
@@ -1864,7 +1864,7 @@
         "ticker": "140410",
         "name": "메지온",
         "market": "KOSDAQ",
-        "market_cap": 20131.0,
+        "market_cap": 20070.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "140410.KQ"
       },
@@ -1872,25 +1872,25 @@
         "ticker": "131290",
         "name": "티에스이",
         "market": "KOSDAQ",
-        "market_cap": 19700.0,
+        "market_cap": 19877.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "131290.KQ"
-      },
-      {
-        "ticker": "178320",
-        "name": "서진시스템",
-        "market": "KOSDAQ",
-        "market_cap": 18480.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "178320.KQ"
       },
       {
         "ticker": "064760",
         "name": "티씨케이",
         "market": "KOSDAQ",
-        "market_cap": 18334.0,
+        "market_cap": 18368.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "064760.KQ"
+      },
+      {
+        "ticker": "178320",
+        "name": "서진시스템",
+        "market": "KOSDAQ",
+        "market_cap": 18321.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "178320.KQ"
       },
       {
         "ticker": "068760",
@@ -1904,7 +1904,7 @@
         "ticker": "357780",
         "name": "솔브레인",
         "market": "KOSDAQ",
-        "market_cap": 17930.0,
+        "market_cap": 18085.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "357780.KQ"
       },
@@ -1912,7 +1912,7 @@
         "ticker": "087010",
         "name": "펩트론",
         "market": "KOSDAQ",
-        "market_cap": 17721.0,
+        "market_cap": 17698.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "087010.KQ"
       },
@@ -1928,7 +1928,7 @@
         "ticker": "080220",
         "name": "제주반도체",
         "market": "KOSDAQ",
-        "market_cap": 17290.0,
+        "market_cap": 17170.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "080220.KQ"
       },
@@ -1936,47 +1936,47 @@
         "ticker": "005290",
         "name": "동진쎄미켐",
         "market": "KOSDAQ",
-        "market_cap": 17024.0,
+        "market_cap": 17151.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "005290.KQ"
-      },
-      {
-        "ticker": "098460",
-        "name": "고영",
-        "market": "KOSDAQ",
-        "market_cap": 16915.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "098460.KQ"
       },
       {
         "ticker": "078600",
         "name": "대주전자재료",
         "market": "KOSDAQ",
-        "market_cap": 16882.0,
+        "market_cap": 16898.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "078600.KQ"
-      },
-      {
-        "ticker": "035900",
-        "name": "JYP Ent.",
-        "market": "KOSDAQ",
-        "market_cap": 16842.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "035900.KQ"
       },
       {
         "ticker": "214150",
         "name": "클래시스",
         "market": "KOSDAQ",
-        "market_cap": 16798.0,
+        "market_cap": 16831.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "214150.KQ"
+      },
+      {
+        "ticker": "098460",
+        "name": "고영",
+        "market": "KOSDAQ",
+        "market_cap": 16812.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "098460.KQ"
+      },
+      {
+        "ticker": "035900",
+        "name": "JYP Ent.",
+        "market": "KOSDAQ",
+        "market_cap": 16771.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "035900.KQ"
       },
       {
         "ticker": "084370",
         "name": "유진테크",
         "market": "KOSDAQ",
-        "market_cap": 16614.0,
+        "market_cap": 16522.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "084370.KQ"
       },
@@ -1984,7 +1984,7 @@
         "ticker": "095610",
         "name": "테스",
         "market": "KOSDAQ",
-        "market_cap": 16456.0,
+        "market_cap": 16398.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "095610.KQ"
       },
@@ -1992,7 +1992,7 @@
         "ticker": "347850",
         "name": "디앤디파마텍",
         "market": "KOSDAQ",
-        "market_cap": 15156.0,
+        "market_cap": 15179.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "347850.KQ"
       },
@@ -2000,7 +2000,7 @@
         "ticker": "214370",
         "name": "케어젠",
         "market": "KOSDAQ",
-        "market_cap": 15094.0,
+        "market_cap": 15148.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "214370.KQ"
       },
@@ -2008,7 +2008,7 @@
         "ticker": "323280",
         "name": "태성",
         "market": "KOSDAQ",
-        "market_cap": 14964.0,
+        "market_cap": 14948.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "323280.KQ"
       },
@@ -2016,7 +2016,7 @@
         "ticker": "067310",
         "name": "하나마이크론",
         "market": "KOSDAQ",
-        "market_cap": 14496.0,
+        "market_cap": 14463.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "067310.KQ"
       },
@@ -2024,7 +2024,7 @@
         "ticker": "440110",
         "name": "파두",
         "market": "KOSDAQ",
-        "market_cap": 14468.0,
+        "market_cap": 14418.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "440110.KQ"
       },
@@ -2032,7 +2032,7 @@
         "ticker": "950260",
         "name": "인제니아테라퓨틱스(Reg.S)",
         "market": "KOSDAQ",
-        "market_cap": 14388.0,
+        "market_cap": 14314.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "950260.KQ"
       },
@@ -2040,15 +2040,23 @@
         "ticker": "293490",
         "name": "카카오게임즈",
         "market": "KOSDAQ",
-        "market_cap": 13877.0,
+        "market_cap": 13930.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "293490.KQ"
+      },
+      {
+        "ticker": "328130",
+        "name": "루닛",
+        "market": "KOSDAQ",
+        "market_cap": 13522.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "328130.KQ"
       },
       {
         "ticker": "032820",
         "name": "우리기술",
         "market": "KOSDAQ",
-        "market_cap": 13615.0,
+        "market_cap": 13512.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "032820.KQ"
       },
@@ -2056,47 +2064,39 @@
         "ticker": "347700",
         "name": "스피어",
         "market": "KOSDAQ",
-        "market_cap": 13429.0,
+        "market_cap": 13481.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "347700.KQ"
-      },
-      {
-        "ticker": "036540",
-        "name": "SFA반도체",
-        "market": "KOSDAQ",
-        "market_cap": 13404.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "036540.KQ"
       },
       {
         "ticker": "043260",
         "name": "성호전자",
         "market": "KOSDAQ",
-        "market_cap": 13385.0,
+        "market_cap": 13355.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "043260.KQ"
+      },
+      {
+        "ticker": "036540",
+        "name": "SFA반도체",
+        "market": "KOSDAQ",
+        "market_cap": 13354.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "036540.KQ"
       },
       {
         "ticker": "003380",
         "name": "하림지주",
         "market": "KOSDAQ",
-        "market_cap": 13373.0,
+        "market_cap": 13228.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "003380.KQ"
-      },
-      {
-        "ticker": "328130",
-        "name": "루닛",
-        "market": "KOSDAQ",
-        "market_cap": 13321.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "328130.KQ"
       },
       {
         "ticker": "086450",
         "name": "동국제약",
         "market": "KOSDAQ",
-        "market_cap": 12936.0,
+        "market_cap": 12981.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "086450.KQ"
       },
@@ -2112,7 +2112,7 @@
         "ticker": "007390",
         "name": "네이처셀",
         "market": "KOSDAQ",
-        "market_cap": 12649.0,
+        "market_cap": 12481.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "007390.KQ"
       },
@@ -2120,7 +2120,7 @@
         "ticker": "290650",
         "name": "엘앤씨바이오",
         "market": "KOSDAQ",
-        "market_cap": 12374.0,
+        "market_cap": 12313.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "290650.KQ"
       },
@@ -2128,17 +2128,9 @@
         "ticker": "131970",
         "name": "두산테스나",
         "market": "KOSDAQ",
-        "market_cap": 12253.0,
+        "market_cap": 12234.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "131970.KQ"
-      },
-      {
-        "ticker": "195940",
-        "name": "HK이노엔",
-        "market": "KOSDAQ",
-        "market_cap": 12083.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "195940.KQ"
       },
       {
         "ticker": "096530",
@@ -2149,10 +2141,18 @@
         "yf_ticker": "096530.KQ"
       },
       {
+        "ticker": "195940",
+        "name": "HK이노엔",
+        "market": "KOSDAQ",
+        "market_cap": 12069.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "195940.KQ"
+      },
+      {
         "ticker": "232140",
         "name": "와이씨",
         "market": "KOSDAQ",
-        "market_cap": 11831.0,
+        "market_cap": 11757.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "232140.KQ"
       },
@@ -2160,7 +2160,7 @@
         "ticker": "140860",
         "name": "파크시스템스",
         "market": "KOSDAQ",
-        "market_cap": 11743.0,
+        "market_cap": 11708.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "140860.KQ"
       },
@@ -2176,17 +2176,9 @@
         "ticker": "204270",
         "name": "제이앤티씨",
         "market": "KOSDAQ",
-        "market_cap": 11558.0,
+        "market_cap": 11512.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "204270.KQ"
-      },
-      {
-        "ticker": "083650",
-        "name": "비에이치아이",
-        "market": "KOSDAQ",
-        "market_cap": 11511.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "083650.KQ"
       },
       {
         "ticker": "039200",
@@ -2197,10 +2189,18 @@
         "yf_ticker": "039200.KQ"
       },
       {
+        "ticker": "083650",
+        "name": "비에이치아이",
+        "market": "KOSDAQ",
+        "market_cap": 11434.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "083650.KQ"
+      },
+      {
         "ticker": "089030",
         "name": "테크윙",
         "market": "KOSDAQ",
-        "market_cap": 11209.0,
+        "market_cap": 11172.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "089030.KQ"
       },
@@ -2208,7 +2208,7 @@
         "ticker": "491000",
         "name": "리브스메드",
         "market": "KOSDAQ",
-        "market_cap": 10885.0,
+        "market_cap": 11138.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "491000.KQ"
       },
@@ -2221,26 +2221,26 @@
         "yf_ticker": "082920.KQ"
       },
       {
-        "ticker": "100790",
-        "name": "미래에셋벤처투자",
-        "market": "KOSDAQ",
-        "market_cap": 10438.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "100790.KQ"
-      },
-      {
         "ticker": "099320",
         "name": "쎄트렉아이",
         "market": "KOSDAQ",
-        "market_cap": 10294.0,
+        "market_cap": 10426.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "099320.KQ"
+      },
+      {
+        "ticker": "100790",
+        "name": "미래에셋벤처투자",
+        "market": "KOSDAQ",
+        "market_cap": 10401.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "100790.KQ"
       },
       {
         "ticker": "121600",
         "name": "나노신소재",
         "market": "KOSDAQ",
-        "market_cap": 10067.0,
+        "market_cap": 10055.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "121600.KQ"
       },
@@ -2248,7 +2248,7 @@
         "ticker": "056190",
         "name": "SFA",
         "market": "KOSDAQ",
-        "market_cap": 10036.0,
+        "market_cap": 9983.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "056190.KQ"
       },
@@ -2256,7 +2256,7 @@
         "ticker": "032500",
         "name": "케이엠더블유",
         "market": "KOSDAQ",
-        "market_cap": 9915.0,
+        "market_cap": 9894.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "032500.KQ"
       },
@@ -2264,23 +2264,15 @@
         "ticker": "065350",
         "name": "신성델타테크",
         "market": "KOSDAQ",
-        "market_cap": 9812.0,
+        "market_cap": 9743.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "065350.KQ"
-      },
-      {
-        "ticker": "160190",
-        "name": "하이젠알앤엠",
-        "market": "KOSDAQ",
-        "market_cap": 9761.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "160190.KQ"
       },
       {
         "ticker": "420770",
         "name": "기가비스",
         "market": "KOSDAQ",
-        "market_cap": 9748.0,
+        "market_cap": 9735.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "420770.KQ"
       },
@@ -2288,15 +2280,23 @@
         "ticker": "035760",
         "name": "CJ ENM",
         "market": "KOSDAQ",
-        "market_cap": 9693.0,
+        "market_cap": 9671.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "035760.KQ"
+      },
+      {
+        "ticker": "160190",
+        "name": "하이젠알앤엠",
+        "market": "KOSDAQ",
+        "market_cap": 9637.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "160190.KQ"
       },
       {
         "ticker": "295310",
         "name": "에이치브이엠",
         "market": "KOSDAQ",
-        "market_cap": 9585.0,
+        "market_cap": 9559.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "295310.KQ"
       },
@@ -2304,31 +2304,31 @@
         "ticker": "251970",
         "name": "펌텍코리아",
         "market": "KOSDAQ",
-        "market_cap": 9486.0,
+        "market_cap": 9523.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "251970.KQ"
-      },
-      {
-        "ticker": "356860",
-        "name": "티엘비",
-        "market": "KOSDAQ",
-        "market_cap": 9338.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "356860.KQ"
       },
       {
         "ticker": "950160",
         "name": "코오롱티슈진",
         "market": "KOSDAQ",
-        "market_cap": 9296.0,
+        "market_cap": 9321.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "950160.KQ"
+      },
+      {
+        "ticker": "356860",
+        "name": "티엘비",
+        "market": "KOSDAQ",
+        "market_cap": 9303.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "356860.KQ"
       },
       {
         "ticker": "122870",
         "name": "와이지엔터테인먼트",
         "market": "KOSDAQ",
-        "market_cap": 9093.0,
+        "market_cap": 9075.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "122870.KQ"
       },
@@ -2344,15 +2344,23 @@
         "ticker": "089970",
         "name": "브이엠",
         "market": "KOSDAQ",
-        "market_cap": 8946.0,
+        "market_cap": 8933.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "089970.KQ"
+      },
+      {
+        "ticker": "253450",
+        "name": "스튜디오드래곤",
+        "market": "KOSDAQ",
+        "market_cap": 8597.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "253450.KQ"
       },
       {
         "ticker": "090710",
         "name": "휴림로봇",
         "market": "KOSDAQ",
-        "market_cap": 8672.0,
+        "market_cap": 8552.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "090710.KQ"
       },
@@ -2360,17 +2368,9 @@
         "ticker": "127120",
         "name": "제이에스링크",
         "market": "KOSDAQ",
-        "market_cap": 8583.0,
+        "market_cap": 8489.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "127120.KQ"
-      },
-      {
-        "ticker": "253450",
-        "name": "스튜디오드래곤",
-        "market": "KOSDAQ",
-        "market_cap": 8582.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "253450.KQ"
       },
       {
         "ticker": "093320",
@@ -2384,7 +2384,7 @@
         "ticker": "476830",
         "name": "알지노믹스",
         "market": "KOSDAQ",
-        "market_cap": 8469.0,
+        "market_cap": 8427.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "476830.KQ"
       },
@@ -2392,15 +2392,23 @@
         "ticker": "281740",
         "name": "레이크머티리얼즈",
         "market": "KOSDAQ",
-        "market_cap": 8289.0,
+        "market_cap": 8321.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "281740.KQ"
+      },
+      {
+        "ticker": "445680",
+        "name": "큐리옥스바이오시스템즈",
+        "market": "KOSDAQ",
+        "market_cap": 8303.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "445680.KQ"
       },
       {
         "ticker": "356680",
         "name": "엑스게이트",
         "market": "KOSDAQ",
-        "market_cap": 8278.0,
+        "market_cap": 8249.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "356680.KQ"
       },
@@ -2408,23 +2416,15 @@
         "ticker": "468530",
         "name": "프로티나",
         "market": "KOSDAQ",
-        "market_cap": 8218.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "468530.KQ"
-      },
-      {
-        "ticker": "466100",
-        "name": "클로봇",
-        "market": "KOSDAQ",
         "market_cap": 8107.0,
         "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "466100.KQ"
+        "yf_ticker": "468530.KQ"
       },
       {
         "ticker": "166090",
         "name": "하나머티리얼즈",
         "market": "KOSDAQ",
-        "market_cap": 8099.0,
+        "market_cap": 8079.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "166090.KQ"
       },
@@ -2432,23 +2432,23 @@
         "ticker": "083450",
         "name": "GST",
         "market": "KOSDAQ",
-        "market_cap": 8082.0,
+        "market_cap": 8063.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "083450.KQ"
       },
       {
-        "ticker": "445680",
-        "name": "큐리옥스바이오시스템즈",
+        "ticker": "466100",
+        "name": "클로봇",
         "market": "KOSDAQ",
-        "market_cap": 8062.0,
+        "market_cap": 8060.0,
         "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "445680.KQ"
+        "yf_ticker": "466100.KQ"
       },
       {
         "ticker": "183300",
         "name": "코미코",
         "market": "KOSDAQ",
-        "market_cap": 7838.0,
+        "market_cap": 7828.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "183300.KQ"
       },
@@ -2456,7 +2456,7 @@
         "ticker": "171090",
         "name": "선익시스템",
         "market": "KOSDAQ",
-        "market_cap": 7575.0,
+        "market_cap": 7555.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "171090.KQ"
       },
@@ -2464,23 +2464,15 @@
         "ticker": "036830",
         "name": "솔브레인홀딩스",
         "market": "KOSDAQ",
-        "market_cap": 7556.0,
+        "market_cap": 7535.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "036830.KQ"
-      },
-      {
-        "ticker": "115180",
-        "name": "큐리언트",
-        "market": "KOSDAQ",
-        "market_cap": 7473.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "115180.KQ"
       },
       {
         "ticker": "388720",
         "name": "유일로보틱스",
         "market": "KOSDAQ",
-        "market_cap": 7446.0,
+        "market_cap": 7363.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "388720.KQ"
       },
@@ -2488,25 +2480,25 @@
         "ticker": "126340",
         "name": "비나텍",
         "market": "KOSDAQ",
-        "market_cap": 7425.0,
+        "market_cap": 7324.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "126340.KQ"
+      },
+      {
+        "ticker": "115180",
+        "name": "큐리언트",
+        "market": "KOSDAQ",
+        "market_cap": 7252.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "115180.KQ"
       },
       {
         "ticker": "031330",
         "name": "에스에이엠티",
         "market": "KOSDAQ",
-        "market_cap": 7200.0,
+        "market_cap": 7160.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "031330.KQ"
-      },
-      {
-        "ticker": "085660",
-        "name": "차바이오텍",
-        "market": "KOSDAQ",
-        "market_cap": 7131.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "085660.KQ"
       },
       {
         "ticker": "252990",
@@ -2517,34 +2509,42 @@
         "yf_ticker": "252990.KQ"
       },
       {
+        "ticker": "085660",
+        "name": "차바이오텍",
+        "market": "KOSDAQ",
+        "market_cap": 7066.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "085660.KQ"
+      },
+      {
         "ticker": "032190",
         "name": "다우데이타",
         "market": "KOSDAQ",
-        "market_cap": 7043.0,
+        "market_cap": 7024.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "032190.KQ"
-      },
-      {
-        "ticker": "101490",
-        "name": "에스앤에스텍",
-        "market": "KOSDAQ",
-        "market_cap": 6993.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "101490.KQ"
       },
       {
         "ticker": "092870",
         "name": "엑시콘",
         "market": "KOSDAQ",
-        "market_cap": 6943.0,
+        "market_cap": 7021.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "092870.KQ"
+      },
+      {
+        "ticker": "101490",
+        "name": "에스앤에스텍",
+        "market": "KOSDAQ",
+        "market_cap": 6982.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "101490.KQ"
       },
       {
         "ticker": "417200",
         "name": "LS머트리얼즈",
         "market": "KOSDAQ",
-        "market_cap": 6928.0,
+        "market_cap": 6901.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "417200.KQ"
       },
@@ -2560,31 +2560,31 @@
         "ticker": "090360",
         "name": "로보스타",
         "market": "KOSDAQ",
-        "market_cap": 6728.0,
+        "market_cap": 6689.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "090360.KQ"
-      },
-      {
-        "ticker": "358570",
-        "name": "지아이이노베이션",
-        "market": "KOSDAQ",
-        "market_cap": 6645.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "358570.KQ"
       },
       {
         "ticker": "189300",
         "name": "인텔리안테크",
         "market": "KOSDAQ",
-        "market_cap": 6614.0,
+        "market_cap": 6625.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "189300.KQ"
+      },
+      {
+        "ticker": "358570",
+        "name": "지아이이노베이션",
+        "market": "KOSDAQ",
+        "market_cap": 6594.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "358570.KQ"
       },
       {
         "ticker": "079940",
         "name": "가비아",
         "market": "KOSDAQ",
-        "market_cap": 6596.0,
+        "market_cap": 6590.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "079940.KQ"
       },
@@ -2592,7 +2592,7 @@
         "ticker": "425420",
         "name": "티에프이",
         "market": "KOSDAQ",
-        "market_cap": 6519.0,
+        "market_cap": 6507.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "425420.KQ"
       },
@@ -2600,7 +2600,7 @@
         "ticker": "458870",
         "name": "씨어스",
         "market": "KOSDAQ",
-        "market_cap": 6500.0,
+        "market_cap": 6469.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "458870.KQ"
       },
@@ -2608,7 +2608,7 @@
         "ticker": "074600",
         "name": "원익QnC",
         "market": "KOSDAQ",
-        "market_cap": 6454.0,
+        "market_cap": 6427.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "074600.KQ"
       },
@@ -2616,47 +2616,39 @@
         "ticker": "033790",
         "name": "피노",
         "market": "KOSDAQ",
-        "market_cap": 6399.0,
+        "market_cap": 6365.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "033790.KQ"
-      },
-      {
-        "ticker": "024850",
-        "name": "HLB이노베이션",
-        "market": "KOSDAQ",
-        "market_cap": 6357.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "024850.KQ"
       },
       {
         "ticker": "263860",
         "name": "지니언스",
         "market": "KOSDAQ",
-        "market_cap": 6338.0,
+        "market_cap": 6347.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "263860.KQ"
-      },
-      {
-        "ticker": "059090",
-        "name": "미코",
-        "market": "KOSDAQ",
-        "market_cap": 6332.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "059090.KQ"
       },
       {
         "ticker": "137400",
         "name": "피엔티",
         "market": "KOSDAQ",
-        "market_cap": 6325.0,
+        "market_cap": 6308.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "137400.KQ"
+      },
+      {
+        "ticker": "059090",
+        "name": "미코",
+        "market": "KOSDAQ",
+        "market_cap": 6292.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "059090.KQ"
       },
       {
         "ticker": "052400",
         "name": "코나아이",
         "market": "KOSDAQ",
-        "market_cap": 6301.0,
+        "market_cap": 6290.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "052400.KQ"
       },
@@ -2664,25 +2656,33 @@
         "ticker": "053610",
         "name": "프로텍",
         "market": "KOSDAQ",
-        "market_cap": 6273.0,
+        "market_cap": 6237.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "053610.KQ"
+      },
+      {
+        "ticker": "024850",
+        "name": "HLB이노베이션",
+        "market": "KOSDAQ",
+        "market_cap": 6222.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "024850.KQ"
       },
       {
         "ticker": "038500",
         "name": "삼표시멘트",
         "market": "KOSDAQ",
-        "market_cap": 6194.0,
+        "market_cap": 6205.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "038500.KQ"
       },
       {
-        "ticker": "060250",
-        "name": "NHN KCP",
+        "ticker": "042000",
+        "name": "카페24",
         "market": "KOSDAQ",
-        "market_cap": 6173.0,
+        "market_cap": 6190.0,
         "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "060250.KQ"
+        "yf_ticker": "042000.KQ"
       },
       {
         "ticker": "023160",
@@ -2701,10 +2701,18 @@
         "yf_ticker": "048410.KQ"
       },
       {
+        "ticker": "060250",
+        "name": "NHN KCP",
+        "market": "KOSDAQ",
+        "market_cap": 6145.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "060250.KQ"
+      },
+      {
         "ticker": "050890",
         "name": "쏠리드",
         "market": "KOSDAQ",
-        "market_cap": 6124.0,
+        "market_cap": 6106.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "050890.KQ"
       },
@@ -2712,25 +2720,9 @@
         "ticker": "033100",
         "name": "제룡전기",
         "market": "KOSDAQ",
-        "market_cap": 6015.0,
+        "market_cap": 6007.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "033100.KQ"
-      },
-      {
-        "ticker": "042000",
-        "name": "카페24",
-        "market": "KOSDAQ",
-        "market_cap": 5984.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "042000.KQ"
-      },
-      {
-        "ticker": "041830",
-        "name": "인바디",
-        "market": "KOSDAQ",
-        "market_cap": 5952.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "041830.KQ"
       },
       {
         "ticker": "161580",
@@ -2741,10 +2733,18 @@
         "yf_ticker": "161580.KQ"
       },
       {
+        "ticker": "041830",
+        "name": "인바디",
+        "market": "KOSDAQ",
+        "market_cap": 5925.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "041830.KQ"
+      },
+      {
         "ticker": "476060",
         "name": "온코닉테라퓨틱스",
         "market": "KOSDAQ",
-        "market_cap": 5880.0,
+        "market_cap": 5889.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "476060.KQ"
       },
@@ -2752,7 +2752,7 @@
         "ticker": "290550",
         "name": "디케이티",
         "market": "KOSDAQ",
-        "market_cap": 5840.0,
+        "market_cap": 5860.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "290550.KQ"
       },
@@ -2768,7 +2768,7 @@
         "ticker": "086900",
         "name": "메디톡스",
         "market": "KOSDAQ",
-        "market_cap": 5729.0,
+        "market_cap": 5678.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "086900.KQ"
       },
@@ -2776,7 +2776,7 @@
         "ticker": "102710",
         "name": "이엔에프테크놀로지",
         "market": "KOSDAQ",
-        "market_cap": 5622.0,
+        "market_cap": 5658.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "102710.KQ"
       },
@@ -2784,25 +2784,25 @@
         "ticker": "014620",
         "name": "성광벤드",
         "market": "KOSDAQ",
-        "market_cap": 5617.0,
+        "market_cap": 5604.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "014620.KQ"
-      },
-      {
-        "ticker": "327260",
-        "name": "RF머트리얼즈",
-        "market": "KOSDAQ",
-        "market_cap": 5585.0,
-        "universe_source": "naver_mobile_market_cap_v2",
-        "yf_ticker": "327260.KQ"
       },
       {
         "ticker": "222080",
         "name": "SFA넥셀",
         "market": "KOSDAQ",
-        "market_cap": 5569.0,
+        "market_cap": 5577.0,
         "universe_source": "naver_mobile_market_cap_v2",
         "yf_ticker": "222080.KQ"
+      },
+      {
+        "ticker": "036810",
+        "name": "에프에스티",
+        "market": "KOSDAQ",
+        "market_cap": 5542.0,
+        "universe_source": "naver_mobile_market_cap_v2",
+        "yf_ticker": "036810.KQ"
       }
     ]
   }
