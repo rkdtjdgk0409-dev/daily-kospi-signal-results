@@ -182,10 +182,10 @@
       "highest_close": 36950.0,
       "tp1_done": false,
       "last_status": "WATCH",
-      "last_exit_risk": 52.8,
-      "last_close": 29550.0,
-      "trailing_stop": 27379.81,
-      "updated_date": "2026-12-17"
+      "last_exit_risk": 52.6,
+      "last_close": 28750.0,
+      "trailing_stop": 27354.35,
+      "updated_date": "2026-12-18"
     },
     "090710": {
       "ticker": "090710",
@@ -1423,5 +1423,5 @@
       "exit_reason": "추세 반전 + DMI/Alpha 약화가 중첩"
     }
   ],
-  "updated_at": "2026-12-19T10:03:48+09:00"
+  "updated_at": "2026-12-22T01:17:29+09:00"
 }
