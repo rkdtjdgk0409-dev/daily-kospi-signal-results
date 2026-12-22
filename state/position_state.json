@@ -24,9 +24,9 @@
       "highest_close": 16480.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 21.0,
-      "last_close": 14330.0,
-      "trailing_stop": 13159.25,
+      "last_exit_risk": 25.0,
+      "last_close": 14400.0,
+      "trailing_stop": 13165.06,
       "updated_date": "2026-12-22"
     },
     "251970": {
@@ -38,9 +38,9 @@
       "highest_close": 79900.0,
       "tp1_done": true,
       "last_status": "HOLD",
-      "last_exit_risk": 31.0,
-      "last_close": 74000.0,
-      "trailing_stop": 67675.33,
+      "last_exit_risk": 35.0,
+      "last_close": 74600.0,
+      "trailing_stop": 67645.13,
       "updated_date": "2026-12-22",
       "tp1_date": "2026-10-30"
     },
@@ -64,12 +64,12 @@
       "market": "KOSDAQ",
       "entry_date": "2026-10-14",
       "entry_price": 88200.0,
-      "highest_close": 340000.0,
+      "highest_close": 342500.0,
       "tp1_done": true,
       "last_status": "STRONG HOLD",
-      "last_exit_risk": 0.0,
-      "last_close": 340000.0,
-      "trailing_stop": 241285.88,
+      "last_exit_risk": 4.0,
+      "last_close": 342500.0,
+      "trailing_stop": 243785.88,
       "updated_date": "2026-12-22",
       "tp1_date": "2026-12-15"
     },
@@ -96,9 +96,9 @@
       "highest_close": 20100.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 7.0,
-      "last_close": 19340.0,
-      "trailing_stop": 15785.22,
+      "last_exit_risk": 15.0,
+      "last_close": 18610.0,
+      "trailing_stop": 15438.83,
       "updated_date": "2026-12-22"
     },
     "068270": {
@@ -111,8 +111,8 @@
       "tp1_done": false,
       "last_status": "WATCH",
       "last_exit_risk": 49.6,
-      "last_close": 211500.0,
-      "trailing_stop": 203123.16,
+      "last_close": 213500.0,
+      "trailing_stop": 203342.15,
       "updated_date": "2026-12-22"
     },
     "009420": {
@@ -125,8 +125,8 @@
       "tp1_done": true,
       "last_status": "HOLD",
       "last_exit_risk": 36.0,
-      "last_close": 56900.0,
-      "trailing_stop": 55654.33,
+      "last_close": 57000.0,
+      "trailing_stop": 55592.01,
       "updated_date": "2026-12-22",
       "tp1_date": "2026-12-01"
     },
@@ -140,8 +140,8 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 23.0,
-      "last_close": 77100.0,
-      "trailing_stop": 66970.05,
+      "last_close": 78600.0,
+      "trailing_stop": 67306.5,
       "updated_date": "2026-12-22"
     },
     "030530": {
@@ -153,9 +153,9 @@
       "highest_close": 35350.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 19.0,
-      "last_close": 30100.0,
-      "trailing_stop": 26642.35,
+      "last_exit_risk": 29.0,
+      "last_close": 29750.0,
+      "trailing_stop": 26409.2,
       "updated_date": "2026-12-22"
     },
     "290550": {
@@ -166,10 +166,10 @@
       "entry_price": 27950.0,
       "highest_close": 36950.0,
       "tp1_done": false,
-      "last_status": "HOLD",
-      "last_exit_risk": 43.4,
-      "last_close": 28450.0,
-      "trailing_stop": 27727.13,
+      "last_status": "WATCH",
+      "last_exit_risk": 48.5,
+      "last_close": 28500.0,
+      "trailing_stop": 27600.7,
       "updated_date": "2026-12-22"
     },
     "090710": {
@@ -181,9 +181,9 @@
       "highest_close": 7840.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 21.0,
-      "last_close": 6990.0,
-      "trailing_stop": 6094.05,
+      "last_exit_risk": 25.0,
+      "last_close": 6950.0,
+      "trailing_stop": 6086.36,
       "updated_date": "2026-12-22"
     },
     "302440": {
@@ -195,9 +195,9 @@
       "highest_close": 40600.0,
       "tp1_done": false,
       "last_status": "WATCH",
-      "last_exit_risk": 49.1,
-      "last_close": 37250.0,
-      "trailing_stop": 36448.54,
+      "last_exit_risk": 47.1,
+      "last_close": 37500.0,
+      "trailing_stop": 36463.52,
       "updated_date": "2026-12-22"
     },
     "192820": {
@@ -209,9 +209,9 @@
       "highest_close": 356000.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 25.0,
+      "last_exit_risk": 19.0,
       "last_close": 350500.0,
-      "trailing_stop": 302777.48,
+      "trailing_stop": 302675.91,
       "updated_date": "2026-12-22"
     },
     "326030": {
@@ -223,9 +223,9 @@
       "highest_close": 97500.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 40.0,
-      "last_close": 87300.0,
-      "trailing_stop": 86583.63,
+      "last_exit_risk": 36.0,
+      "last_close": 87600.0,
+      "trailing_stop": 86576.5,
       "updated_date": "2026-12-22"
     },
     "307950": {
@@ -238,8 +238,8 @@
       "tp1_done": false,
       "last_status": "STRONG HOLD",
       "last_exit_risk": 4.0,
-      "last_close": 467500.0,
-      "trailing_stop": 378504.34,
+      "last_close": 466000.0,
+      "trailing_stop": 378017.23,
       "updated_date": "2026-12-22"
     },
     "437730": {
@@ -251,9 +251,9 @@
       "highest_close": 85900.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 17.0,
-      "last_close": 78200.0,
-      "trailing_stop": 65675.2,
+      "last_exit_risk": 21.0,
+      "last_close": 77700.0,
+      "trailing_stop": 65545.05,
       "updated_date": "2026-12-22"
     },
     "466100": {
@@ -265,9 +265,9 @@
       "highest_close": 26400.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 15.0,
-      "last_close": 25700.0,
-      "trailing_stop": 21772.67,
+      "last_exit_risk": 19.0,
+      "last_close": 25500.0,
+      "trailing_stop": 21741.87,
       "updated_date": "2026-12-22"
     },
     "319400": {
@@ -279,9 +279,9 @@
       "highest_close": 19820.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 3.0,
-      "last_close": 19260.0,
-      "trailing_stop": 17010.71,
+      "last_exit_risk": 7.0,
+      "last_close": 18930.0,
+      "trailing_stop": 16923.92,
       "updated_date": "2026-12-22"
     },
     "099320": {
@@ -294,8 +294,8 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 7.0,
-      "last_close": 95500.0,
-      "trailing_stop": 80282.1,
+      "last_close": 95300.0,
+      "trailing_stop": 80241.56,
       "updated_date": "2026-12-22"
     },
     "347700": {
@@ -307,9 +307,9 @@
       "highest_close": 27000.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 13.0,
-      "last_close": 26600.0,
-      "trailing_stop": 20713.54,
+      "last_exit_risk": 17.0,
+      "last_close": 26900.0,
+      "trailing_stop": 20783.65,
       "updated_date": "2026-12-22"
     },
     "050890": {
@@ -321,9 +321,9 @@
       "highest_close": 11080.0,
       "tp1_done": false,
       "last_status": "STRONG HOLD",
-      "last_exit_risk": 0.0,
-      "last_close": 11080.0,
-      "trailing_stop": 9229.82,
+      "last_exit_risk": 4.0,
+      "last_close": 10950.0,
+      "trailing_stop": 9207.85,
       "updated_date": "2026-12-22"
     },
     "195940": {
@@ -335,9 +335,9 @@
       "highest_close": 43600.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 11.0,
-      "last_close": 43000.0,
-      "trailing_stop": 38608.51,
+      "last_exit_risk": 15.0,
+      "last_close": 42550.0,
+      "trailing_stop": 38563.12,
       "updated_date": "2026-12-22"
     },
     "100790": {
@@ -349,9 +349,9 @@
       "highest_close": 22450.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 10.0,
-      "last_close": 21400.0,
-      "trailing_stop": 16644.22,
+      "last_exit_risk": 11.0,
+      "last_close": 21950.0,
+      "trailing_stop": 16738.55,
       "updated_date": "2026-12-22"
     },
     "277810": {
@@ -363,9 +363,9 @@
       "highest_close": 609000.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 27.0,
-      "last_close": 524000.0,
-      "trailing_stop": 501547.09,
+      "last_exit_risk": 31.0,
+      "last_close": 522000.0,
+      "trailing_stop": 501135.39,
       "updated_date": "2026-12-22"
     },
     "218410": {
@@ -377,8 +377,8 @@
       "highest_close": 81600.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 3.0,
-      "last_close": 81400.0,
+      "last_exit_risk": 11.0,
+      "last_close": 81100.0,
       "trailing_stop": 67243.01,
       "updated_date": "2026-12-22"
     },
@@ -392,8 +392,8 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 7.0,
-      "last_close": 555000.0,
-      "trailing_stop": 469947.59,
+      "last_close": 554000.0,
+      "trailing_stop": 469801.29,
       "updated_date": "2026-12-22"
     },
     "356680": {
@@ -402,12 +402,12 @@
       "market": "KOSDAQ",
       "entry_date": "2026-12-22",
       "entry_price": 33200.0,
-      "highest_close": 33200.0,
+      "highest_close": 34000.0,
       "tp1_done": false,
       "last_status": "STRONG HOLD",
-      "last_exit_risk": 0.0,
-      "last_close": 33200.0,
-      "trailing_stop": 26159.66,
+      "last_exit_risk": 4.0,
+      "last_close": 34000.0,
+      "trailing_stop": 26325.32,
       "updated_date": "2026-12-22"
     },
     "189300": {
@@ -416,12 +416,12 @@
       "market": "KOSDAQ",
       "entry_date": "2026-12-22",
       "entry_price": 72600.0,
-      "highest_close": 72600.0,
+      "highest_close": 72900.0,
       "tp1_done": false,
       "last_status": "STRONG HOLD",
-      "last_exit_risk": 0.0,
-      "last_close": 72600.0,
-      "trailing_stop": 61860.16,
+      "last_exit_risk": 4.0,
+      "last_close": 72900.0,
+      "trailing_stop": 61904.35,
       "updated_date": "2026-12-22"
     }
   },
@@ -1456,5 +1456,5 @@
       "exit_reason": "추세 반전 + DMI/Alpha 약화가 중첩"
     }
   ],
-  "updated_at": "2026-12-22T12:06:48+09:00"
+  "updated_at": "2026-12-22T23:40:01+09:00"
 }
