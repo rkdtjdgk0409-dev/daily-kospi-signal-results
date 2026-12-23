@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_at": "2026-12-07T15:17:10-05:00",
+  "snapshot_at": "2026-12-23T09:26:18-05:00",
   "sources": {
     "S&P 500": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
     "NASDAQ-100": "https://api.nasdaq.com/api/quote/list-type/nasdaq100"
@@ -246,12 +246,6 @@
         "yf_ticker": "APTV",
         "name": "Aptiv",
         "sector": "Consumer Discretionary"
-      },
-      {
-        "ticker": "ARE",
-        "yf_ticker": "ARE",
-        "name": "Alexandria Real Estate Equities",
-        "sector": "Real Estate"
       },
       {
         "ticker": "ARES",
@@ -1700,6 +1694,12 @@
         "sector": "Industrials"
       },
       {
+        "ticker": "LNG",
+        "yf_ticker": "LNG",
+        "name": "Cheniere Energy",
+        "sector": "Energy"
+      },
+      {
         "ticker": "LNT",
         "yf_ticker": "LNT",
         "name": "Alliant Energy",
@@ -1854,12 +1854,6 @@
         "yf_ticker": "MO",
         "name": "Altria",
         "sector": "Consumer Staples"
-      },
-      {
-        "ticker": "MOS",
-        "yf_ticker": "MOS",
-        "name": "Mosaic Company (The)",
-        "sector": "Materials"
       },
       {
         "ticker": "MPC",
@@ -2357,6 +2351,12 @@
         "ticker": "RMD",
         "yf_ticker": "RMD",
         "name": "ResMed",
+        "sector": "Health Care"
+      },
+      {
+        "ticker": "ROIV",
+        "yf_ticker": "ROIV",
+        "name": "Roivant Sciences",
         "sector": "Health Care"
       },
       {
@@ -3844,6 +3844,38 @@
           "yf_ticker": "TECH",
           "name": "Bio-Techne",
           "sector": "Health Care"
+        }
+      ]
+    },
+    {
+      "detected_at": "2026-12-23T09:26:18-05:00",
+      "index": "S&P 500",
+      "added": [
+        {
+          "ticker": "LNG",
+          "yf_ticker": "LNG",
+          "name": "Cheniere Energy",
+          "sector": "Energy"
+        },
+        {
+          "ticker": "ROIV",
+          "yf_ticker": "ROIV",
+          "name": "Roivant Sciences",
+          "sector": "Health Care"
+        }
+      ],
+      "removed": [
+        {
+          "ticker": "ARE",
+          "yf_ticker": "ARE",
+          "name": "Alexandria Real Estate Equities",
+          "sector": "Real Estate"
+        },
+        {
+          "ticker": "MOS",
+          "yf_ticker": "MOS",
+          "name": "Mosaic Company (The)",
+          "sector": "Materials"
         }
       ]
     }
