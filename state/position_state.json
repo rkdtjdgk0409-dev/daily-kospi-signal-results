@@ -197,7 +197,7 @@
       "last_status": "HOLD",
       "last_exit_risk": 27.0,
       "last_close": 344000.0,
-      "trailing_stop": 305065.01,
+      "trailing_stop": 304754.54,
       "updated_date": "2026-12-24"
     },
     "326030": {
@@ -1489,5 +1489,5 @@
       "exit_reason": "추세 반전 + DMI/Alpha 약화가 중첩"
     }
   ],
-  "updated_at": "2026-12-24T23:51:51+09:00"
+  "updated_at": "2026-12-25T11:14:06+09:00"
 }
