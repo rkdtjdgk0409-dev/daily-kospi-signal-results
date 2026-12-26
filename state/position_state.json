@@ -127,7 +127,7 @@
       "last_status": "HOLD",
       "last_exit_risk": 29.0,
       "last_close": 79100.0,
-      "trailing_stop": 68345.26,
+      "trailing_stop": 68345.27,
       "updated_date": "2026-12-24"
     },
     "030530": {
@@ -197,7 +197,7 @@
       "last_status": "HOLD",
       "last_exit_risk": 27.0,
       "last_close": 344000.0,
-      "trailing_stop": 304754.54,
+      "trailing_stop": 304754.55,
       "updated_date": "2026-12-24"
     },
     "326030": {
@@ -407,7 +407,7 @@
       "last_status": "HOLD",
       "last_exit_risk": 11.0,
       "last_close": 70100.0,
-      "trailing_stop": 61779.46,
+      "trailing_stop": 61779.47,
       "updated_date": "2026-12-24"
     },
     "065350": {
@@ -1489,5 +1489,5 @@
       "exit_reason": "추세 반전 + DMI/Alpha 약화가 중첩"
     }
   ],
-  "updated_at": "2026-12-25T23:47:31+09:00"
+  "updated_at": "2026-12-26T11:05:40+09:00"
 }
