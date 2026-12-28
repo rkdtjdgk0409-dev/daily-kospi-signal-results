@@ -141,7 +141,7 @@
       "last_status": "HOLD",
       "last_exit_risk": 42.0,
       "last_close": 28250.0,
-      "trailing_stop": 26448.53,
+      "trailing_stop": 26448.54,
       "updated_date": "2026-12-24"
     },
     "290550": {
@@ -225,7 +225,7 @@
       "last_status": "STRONG HOLD",
       "last_exit_risk": 11.0,
       "last_close": 500000.0,
-      "trailing_stop": 408456.19,
+      "trailing_stop": 408456.2,
       "updated_date": "2026-12-24"
     },
     "437730": {
@@ -321,7 +321,7 @@
       "highest_close": 43600.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 7.0,
+      "last_exit_risk": 11.0,
       "last_close": 42700.0,
       "trailing_stop": 38876.54,
       "updated_date": "2026-12-24"
@@ -351,7 +351,7 @@
       "last_status": "HOLD",
       "last_exit_risk": 31.0,
       "last_close": 536000.0,
-      "trailing_stop": 511371.03,
+      "trailing_stop": 511371.04,
       "updated_date": "2026-12-24"
     },
     "218410": {
@@ -379,7 +379,7 @@
       "last_status": "HOLD",
       "last_exit_risk": 11.0,
       "last_close": 552000.0,
-      "trailing_stop": 471904.28,
+      "trailing_stop": 471904.29,
       "updated_date": "2026-12-24"
     },
     "356680": {
@@ -1489,5 +1489,5 @@
       "exit_reason": "추세 반전 + DMI/Alpha 약화가 중첩"
     }
   ],
-  "updated_at": "2026-12-26T11:05:40+09:00"
+  "updated_at": "2026-12-29T02:17:40+09:00"
 }
