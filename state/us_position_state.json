@@ -11,9 +11,9 @@
       "tp1_done": false,
       "last_status": "STRONG HOLD",
       "last_exit_risk": 4.0,
-      "last_close": 301.45,
-      "trailing_stop": 285.01,
-      "updated_date": "2026-12-29"
+      "last_close": 303.62,
+      "trailing_stop": 284.21,
+      "updated_date": "2026-12-28"
     },
     "TECH": {
       "ticker": "TECH",
@@ -39,9 +39,9 @@
       "tp1_done": true,
       "last_status": "HOLD",
       "last_exit_risk": 21.0,
-      "last_close": 725.3,
-      "trailing_stop": 681.99,
-      "updated_date": "2026-12-29",
+      "last_close": 727.25,
+      "trailing_stop": 679.42,
+      "updated_date": "2026-12-28",
       "tp1_date": "2026-11-17"
     },
     "WBD": {
@@ -67,10 +67,10 @@
       "highest_close": 685.49,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 15.0,
-      "last_close": 682.21,
-      "trailing_stop": 652.04,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 11.0,
+      "last_close": 682.01,
+      "trailing_stop": 651.22,
+      "updated_date": "2026-12-28"
     },
     "CHD": {
       "ticker": "CHD",
@@ -81,10 +81,10 @@
       "highest_close": 114.9,
       "tp1_done": false,
       "last_status": "WATCH",
-      "last_exit_risk": 49.1,
-      "last_close": 108.55,
-      "trailing_stop": 108.44,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 48.4,
+      "last_close": 108.43,
+      "trailing_stop": 108.32,
+      "updated_date": "2026-12-28"
     },
     "RSG": {
       "ticker": "RSG",
@@ -95,10 +95,10 @@
       "highest_close": 255.9,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 21.0,
-      "last_close": 250.9,
+      "last_exit_risk": 17.0,
+      "last_close": 250.81,
       "trailing_stop": 243.1,
-      "updated_date": "2026-12-29"
+      "updated_date": "2026-12-28"
     },
     "PG": {
       "ticker": "PG",
@@ -109,10 +109,10 @@
       "highest_close": 177.74,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 18.0,
-      "last_close": 174.57,
+      "last_exit_risk": 7.0,
+      "last_close": 175.35,
       "trailing_stop": 169.15,
-      "updated_date": "2026-12-29"
+      "updated_date": "2026-12-28"
     },
     "AJG": {
       "ticker": "AJG",
@@ -123,10 +123,10 @@
       "highest_close": 295.45,
       "tp1_done": true,
       "last_status": "HOLD",
-      "last_exit_risk": 20.0,
-      "last_close": 287.13,
-      "trailing_stop": 277.45,
-      "updated_date": "2026-12-29",
+      "last_exit_risk": 21.0,
+      "last_close": 287.76,
+      "trailing_stop": 276.57,
+      "updated_date": "2026-12-28",
       "tp1_date": "2026-11-05"
     },
     "CME": {
@@ -138,10 +138,10 @@
       "highest_close": 323.63,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 21.0,
-      "last_close": 323.1,
+      "last_exit_risk": 17.0,
+      "last_close": 321.86,
       "trailing_stop": 308.92,
-      "updated_date": "2026-12-29"
+      "updated_date": "2026-12-28"
     },
     "TYL": {
       "ticker": "TYL",
@@ -152,10 +152,10 @@
       "highest_close": 436.7,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 34.1,
-      "last_close": 411.92,
-      "trailing_stop": 404.91,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 34.6,
+      "last_close": 412.16,
+      "trailing_stop": 403.57,
+      "updated_date": "2026-12-28"
     },
     "CBOE": {
       "ticker": "CBOE",
@@ -167,9 +167,9 @@
       "tp1_done": true,
       "last_status": "HOLD",
       "last_exit_risk": 7.0,
-      "last_close": 377.17,
-      "trailing_stop": 362.5,
-      "updated_date": "2026-12-29",
+      "last_close": 375.5,
+      "trailing_stop": 360.92,
+      "updated_date": "2026-12-28",
       "tp1_date": "2026-12-07"
     },
     "GEN": {
@@ -181,10 +181,10 @@
       "highest_close": 32.95,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 7.0,
-      "last_close": 32.95,
-      "trailing_stop": 30.36,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 11.0,
+      "last_close": 32.56,
+      "trailing_stop": 30.21,
+      "updated_date": "2026-12-28"
     },
     "IDXX": {
       "ticker": "IDXX",
@@ -195,10 +195,10 @@
       "highest_close": 734.17,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 15.0,
-      "last_close": 727.22,
-      "trailing_stop": 692.52,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 11.0,
+      "last_close": 730.1,
+      "trailing_stop": 690.77,
+      "updated_date": "2026-12-28"
     },
     "APP": {
       "ticker": "APP",
@@ -210,9 +210,9 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 11.0,
-      "last_close": 494.7,
-      "trailing_stop": 443.76,
-      "updated_date": "2026-12-29"
+      "last_close": 499.06,
+      "trailing_stop": 441.23,
+      "updated_date": "2026-12-28"
     },
     "CDW": {
       "ticker": "CDW",
@@ -224,9 +224,9 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 7.0,
-      "last_close": 187.76,
-      "trailing_stop": 170.62,
-      "updated_date": "2026-12-29"
+      "last_close": 188.68,
+      "trailing_stop": 169.88,
+      "updated_date": "2026-12-28"
     },
     "NDAQ": {
       "ticker": "NDAQ",
@@ -237,10 +237,10 @@
       "highest_close": 116.91,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 11.0,
-      "last_close": 114.92,
-      "trailing_stop": 110.97,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 7.0,
+      "last_close": 114.51,
+      "trailing_stop": 110.74,
+      "updated_date": "2026-12-28"
     },
     "REGN": {
       "ticker": "REGN",
@@ -251,10 +251,10 @@
       "highest_close": 1060.86,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 17.0,
-      "last_close": 1042.48,
-      "trailing_stop": 996.63,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 13.0,
+      "last_close": 1040.0,
+      "trailing_stop": 993.56,
+      "updated_date": "2026-12-28"
     },
     "TSN": {
       "ticker": "TSN",
@@ -266,9 +266,9 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 7.0,
-      "last_close": 64.15,
-      "trailing_stop": 61.48,
-      "updated_date": "2026-12-29"
+      "last_close": 64.08,
+      "trailing_stop": 61.29,
+      "updated_date": "2026-12-28"
     },
     "DLTR": {
       "ticker": "DLTR",
@@ -279,10 +279,10 @@
       "highest_close": 155.82,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 11.0,
-      "last_close": 151.85,
-      "trailing_stop": 141.25,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 13.0,
+      "last_close": 153.58,
+      "trailing_stop": 140.81,
+      "updated_date": "2026-12-28"
     },
     "AWK": {
       "ticker": "AWK",
@@ -293,10 +293,10 @@
       "highest_close": 159.0,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 35.0,
-      "last_close": 151.64,
-      "trailing_stop": 150.57,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 34.0,
+      "last_close": 153.73,
+      "trailing_stop": 150.56,
+      "updated_date": "2026-12-28"
     },
     "DG": {
       "ticker": "DG",
@@ -308,9 +308,9 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 17.0,
-      "last_close": 142.5,
-      "trailing_stop": 132.9,
-      "updated_date": "2026-12-29"
+      "last_close": 144.42,
+      "trailing_stop": 132.87,
+      "updated_date": "2026-12-28"
     },
     "MSI": {
       "ticker": "MSI",
@@ -321,10 +321,10 @@
       "highest_close": 572.21,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 13.0,
-      "last_close": 571.33,
-      "trailing_stop": 543.6,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 17.0,
+      "last_close": 569.8,
+      "trailing_stop": 543.28,
+      "updated_date": "2026-12-28"
     },
     "EW": {
       "ticker": "EW",
@@ -335,10 +335,10 @@
       "highest_close": 108.73,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 42.0,
-      "last_close": 105.32,
-      "trailing_stop": 103.1,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 29.0,
+      "last_close": 105.39,
+      "trailing_stop": 102.83,
+      "updated_date": "2026-12-28"
     },
     "MRSH": {
       "ticker": "MRSH",
@@ -349,10 +349,10 @@
       "highest_close": 219.43,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 16.0,
+      "last_exit_risk": 17.0,
       "last_close": 214.74,
-      "trailing_stop": 207.89,
-      "updated_date": "2026-12-29"
+      "trailing_stop": 207.86,
+      "updated_date": "2026-12-28"
     },
     "COR": {
       "ticker": "COR",
@@ -364,9 +364,9 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 7.0,
-      "last_close": 365.83,
-      "trailing_stop": 346.64,
-      "updated_date": "2026-12-29"
+      "last_close": 365.36,
+      "trailing_stop": 345.66,
+      "updated_date": "2026-12-28"
     },
     "CHTR": {
       "ticker": "CHTR",
@@ -378,9 +378,9 @@
       "tp1_done": false,
       "last_status": "STRONG HOLD",
       "last_exit_risk": 4.0,
-      "last_close": 185.92,
-      "trailing_stop": 165.02,
-      "updated_date": "2026-12-29"
+      "last_close": 185.51,
+      "trailing_stop": 164.05,
+      "updated_date": "2026-12-28"
     },
     "CMCSA": {
       "ticker": "CMCSA",
@@ -391,10 +391,10 @@
       "highest_close": 27.67,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 11.0,
-      "last_close": 27.46,
-      "trailing_stop": 25.68,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 7.0,
+      "last_close": 27.53,
+      "trailing_stop": 25.59,
+      "updated_date": "2026-12-28"
     },
     "PDD": {
       "ticker": "PDD",
@@ -405,10 +405,10 @@
       "highest_close": 91.52,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 24.0,
-      "last_close": 88.32,
-      "trailing_stop": 84.38,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 11.0,
+      "last_close": 89.34,
+      "trailing_stop": 84.2,
+      "updated_date": "2026-12-28"
     },
     "PCG": {
       "ticker": "PCG",
@@ -419,10 +419,10 @@
       "highest_close": 15.01,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 11.0,
-      "last_close": 14.89,
-      "trailing_stop": 14.12,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 7.0,
+      "last_close": 14.98,
+      "trailing_stop": 14.08,
+      "updated_date": "2026-12-28"
     },
     "JBL": {
       "ticker": "JBL",
@@ -433,10 +433,10 @@
       "highest_close": 311.46,
       "tp1_done": false,
       "last_status": "HOLD",
-      "last_exit_risk": 35.0,
-      "last_close": 294.61,
-      "trailing_stop": 274.97,
-      "updated_date": "2026-12-29"
+      "last_exit_risk": 17.0,
+      "last_close": 297.9,
+      "trailing_stop": 273.49,
+      "updated_date": "2026-12-28"
     },
     "PANW": {
       "ticker": "PANW",
@@ -446,11 +446,11 @@
       "entry_price": 465.99,
       "highest_close": 508.94,
       "tp1_done": false,
-      "last_status": "STRONG HOLD",
-      "last_exit_risk": 4.0,
-      "last_close": 508.94,
-      "trailing_stop": 450.9,
-      "updated_date": "2026-12-29"
+      "last_status": "HOLD",
+      "last_exit_risk": 7.0,
+      "last_close": 500.11,
+      "trailing_stop": 447.64,
+      "updated_date": "2026-12-28"
     },
     "IBM": {
       "ticker": "IBM",
@@ -462,9 +462,9 @@
       "tp1_done": false,
       "last_status": "HOLD",
       "last_exit_risk": 7.0,
-      "last_close": 282.96,
-      "trailing_stop": 264.62,
-      "updated_date": "2026-12-29"
+      "last_close": 281.79,
+      "trailing_stop": 263.78,
+      "updated_date": "2026-12-28"
     },
     "DIS": {
       "ticker": "DIS",
@@ -474,11 +474,11 @@
       "entry_price": 130.73,
       "highest_close": 136.27,
       "tp1_done": false,
-      "last_status": "HOLD",
-      "last_exit_risk": 17.0,
-      "last_close": 135.13,
-      "trailing_stop": 129.2,
-      "updated_date": "2026-12-29"
+      "last_status": "STRONG HOLD",
+      "last_exit_risk": 10.0,
+      "last_close": 135.3,
+      "trailing_stop": 128.85,
+      "updated_date": "2026-12-28"
     }
   },
   "closed": [
@@ -2388,5 +2388,5 @@
       "exit_reason": "Trend reversal + DMI/Alpha deterioration overlap."
     }
   ],
-  "updated_at": "2026-12-29T10:50:08-05:00"
+  "updated_at": "2026-12-29T21:33:15-05:00"
 }
